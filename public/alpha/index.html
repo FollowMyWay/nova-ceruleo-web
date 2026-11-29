@@ -17747,7 +17747,7 @@ function loop(ts){
     'fx',                                         // Etapa 3: fx {id, e: 'm'|'p', on: [{id, k, t, n}]} solo al cambiar
     'talents',                                    // Etapa 4: talents {cls, b, s, resets, bp, bf, sp, sf, cost, lvl, max, id?, paid?, err?}
     'tsk', 'tskr', 'psk', 'pmana',
-    'act', 'mact', 'atkr');                       // Etapa 1b: act {by, id, d, r, iv} ataque aceptado (pega en d ms; r = preparación); mact {id, tg, d, rg} un monstruo empieza su golpe; atkr {id, why, iv?} ataque rechazado               // Etapa 5: tsk {id, cd, mp, hit?, ally?, x?, y?} usada; tskr {id, why} rechazada; psk {pid, id, x?, y?} la usó otro; pmana {amt, mp, by}                                   // Etapa 4: talents {cls, b, s, resets, bp, bf, sp, sf, cost, lvl, max, id?, paid?, err?}
+    'act', 'mact', 'atkr', 'atkc');  // Etapa 2b: atkc {by} el ataque básico en preparación se canceló (lo cortó una habilidad)                       // Etapa 1b: act {by, id, d, r, iv} ataque aceptado (pega en d ms; r = preparación); mact {id, tg, d, rg} un monstruo empieza su golpe; atkr {id, why, iv?} ataque rechazado               // Etapa 5: tsk {id, cd, mp, hit?, ally?, x?, y?} usada; tskr {id, why} rechazada; psk {pid, id, x?, y?} la usó otro; pmana {amt, mp, by}                                   // Etapa 4: talents {cls, b, s, resets, bp, bf, sp, sf, cost, lvl, max, id?, paid?, err?}
   /* Errores de cuentas (no suman al control de abuso del protocolo). */
   var AUTH_ERRORS = ['registration_closed', 'bad_username', 'bad_email', 'weak_password', 'user_taken', 'email_taken',
     'bad_credentials', 'banned', 'too_many', 'busy', 'bad_token', 'auth_unavailable', 'server_error'];
