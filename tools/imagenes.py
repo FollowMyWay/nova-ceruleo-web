@@ -61,7 +61,7 @@ def figura(origen, dest, caja=(600, 900), q=82, abajo=True):
 def main():
     E = SRC / 'escenas'
     # Portada y cabezas de página
-    escena('G_puerta_este', 'portada.webp', ancho=2240, extra=[1280], q=72)
+    escena('3_llanuras', 'portada.webp', ancho=2240, extra=[1280], q=72)   # elegida por el usuario el 06/12
     for n, d in [('H4_atardecer', 'mundo/cabeza-mundo.webp'), ('E_puerta_sur', 'mundo/cabeza-clases.webp'),
                  ('N6_rio', 'mundo/cabeza-caracteristicas.webp'), ('C_puerto', 'mundo/cabeza-noticias.webp'),
                  ('H5_noche', 'mundo/cabeza-comunidad.webp'), ('H_muralla', 'mundo/cabeza-descarga.webp'),
