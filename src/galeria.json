@@ -1,0 +1,313 @@
+[
+ {
+  "id": "escenarios",
+  "titulo": "Escenarios",
+  "items": [
+   {
+    "img": "/img/mundo/exploracion.webp",
+    "titulo": "El puente de la puerta este",
+    "alt": "El puente de madera hacia la puerta este de Puerto Aurora, sobre el agua."
+   },
+   {
+    "img": "/img/mundo/puerto-aurora.webp",
+    "titulo": "Puerto Aurora desde lo alto",
+    "alt": "Puerto Aurora vista desde lo alto: murallas, torres, la plaza y los tejados."
+   },
+   {
+    "img": "/img/mundo/ciudad.webp",
+    "titulo": "El castillo y la ciudad alta",
+    "alt": "El castillo de Puerto Aurora, sus escalinatas y los tejados de la ciudad alta."
+   },
+   {
+    "img": "/img/mundo/puerto.webp",
+    "titulo": "El puerto",
+    "alt": "Un barco amarrado en el puerto de Puerto Aurora."
+   },
+   {
+    "img": "/img/mundo/muralla.webp",
+    "titulo": "Las murallas",
+    "alt": "Las murallas y torres de Puerto Aurora con el bosque detrás."
+   },
+   {
+    "img": "/img/mundo/llanuras.webp",
+    "titulo": "Llanuras de Ceruleo",
+    "alt": "Pinos, rocas y pasto en las Llanuras de Ceruleo."
+   },
+   {
+    "img": "/img/mundo/ruinas.webp",
+    "titulo": "Ruinas Nova",
+    "alt": "Columnas rotas y piedras de las Ruinas Nova."
+   },
+   {
+    "img": "/img/mundo/tierras-ardientes.webp",
+    "titulo": "Tierras Ardientes",
+    "alt": "Suelo de lava agrietada y rocas en las Tierras Ardientes."
+   },
+   {
+    "img": "/img/mundo/zahir.webp",
+    "titulo": "Dunas del Ocaso",
+    "alt": "Las dunas del desierto con cactus y rocas."
+   }
+  ]
+ },
+ {
+  "id": "mapa-nuevo",
+  "titulo": "El continente",
+  "etiqueta": "Próximamente",
+  "nota": "Imágenes del mapa nuevo, que todavía no está abierto.",
+  "items": [
+   {
+    "img": "/img/mundo/valdeceniza.webp",
+    "titulo": "Valdeceniza, capital de Umbría",
+    "alt": "La ciudadela de Valdeceniza al fondo de una calle con braseros.",
+    "prox": true
+   },
+   {
+    "img": "/img/mundo/valdeceniza-plaza.webp",
+    "titulo": "La plaza de Valdeceniza",
+    "alt": "La plaza de Valdeceniza con su catedral.",
+    "prox": true
+   },
+   {
+    "img": "/img/mundo/fortaleza.webp",
+    "titulo": "Corona Cerúlea",
+    "alt": "La fortaleza Corona Cerúlea vista desde el aire.",
+    "prox": true
+   },
+   {
+    "img": "/img/mundo/fortaleza-aire.webp",
+    "titulo": "Atalaya del Ocaso",
+    "alt": "La puerta de la fortaleza Atalaya del Ocaso.",
+    "prox": true
+   },
+   {
+    "img": "/img/mundo/pueblos.webp",
+    "titulo": "El oasis de Arenaseca",
+    "alt": "Casas de adobe y palmeras alrededor del oasis de Arenaseca.",
+    "prox": true
+   },
+   {
+    "img": "/img/mundo/molinos.webp",
+    "titulo": "Molinos de Velia",
+    "alt": "El molino de Molinos de Velia en la llanura.",
+    "prox": true
+   },
+   {
+    "img": "/img/mundo/pico-albo.webp",
+    "titulo": "La mina de Pico Albo",
+    "alt": "La entrada a la mina de Pico Albo al pie de la montaña.",
+    "prox": true
+   },
+   {
+    "img": "/img/mundo/atardecer.webp",
+    "titulo": "Atardecer en el bosque",
+    "alt": "Árboles y pasto al atardecer en el mapa nuevo.",
+    "prox": true
+   },
+   {
+    "img": "/img/mundo/noche.webp",
+    "titulo": "La noche",
+    "alt": "El bosque de noche, con estrellas.",
+    "prox": true
+   }
+  ]
+ },
+ {
+  "id": "mazmorras",
+  "titulo": "Mazmorras",
+  "items": [
+   {
+    "img": "/img/mundo/cripta.webp",
+    "titulo": "Emboscada en la Cripta Nova",
+    "alt": "Un guerrero rodeado de trasgos en una sala de la Cripta Nova, entre braseros."
+   },
+   {
+    "img": "/img/mundo/cripta-sala.webp",
+    "titulo": "Una sala de la Cripta Nova",
+    "alt": "Estandartes, braseros y una alfombra violeta en la Cripta Nova."
+   },
+   {
+    "img": "/img/mundo/necropolis.webp",
+    "titulo": "La Necrópolis Umbral",
+    "alt": "Esqueletos y guardianes en una sala de la Necrópolis Umbral, iluminada de verde."
+   }
+  ]
+ },
+ {
+  "id": "personajes",
+  "titulo": "Personajes",
+  "items": [
+   {
+    "img": "/img/heroes-grupo.webp",
+    "titulo": "Los cuatro héroes",
+    "alt": "Guerrero, Tanque, Mago y Arquero juntos.",
+    "figura": true,
+    "w": 1225,
+    "h": 787
+   },
+   {
+    "img": "/img/clases/guerrero-accion.webp",
+    "titulo": "Guerrero · Tajo Nova",
+    "alt": "El Guerrero levanta la espada para un golpe.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/clases/tanque-accion.webp",
+    "titulo": "Tanque · Muro Nova",
+    "alt": "El Tanque se cubre con el escudo.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/clases/mago-accion.webp",
+    "titulo": "Mago · Pulso Umbral",
+    "alt": "El Mago lanza un hechizo con su bastón.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/clases/arquero-accion.webp",
+    "titulo": "Arquero · Disparo Certero",
+    "alt": "El Arquero tensa el arco.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/mundo/cementerio.webp",
+    "titulo": "Emboscada en el cementerio",
+    "alt": "Un guerrero rodeado de esqueletos entre tumbas."
+   },
+   {
+    "img": "/img/mundo/gargolas.webp",
+    "titulo": "Gárgolas en la Fortaleza Rota",
+    "alt": "Un tanque frente a dos gárgolas."
+   },
+   {
+    "img": "/img/mundo/combate.webp",
+    "titulo": "Escorpiones en las dunas",
+    "alt": "Un arquero frente a escorpiones y un chacal arquero."
+   }
+  ]
+ },
+ {
+  "id": "criaturas",
+  "titulo": "Criaturas",
+  "items": [
+   {
+    "img": "/img/bestias/grg.webp",
+    "titulo": "Gárgola Gris",
+    "alt": "Gárgola Gris con las alas abiertas.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/yeti.webp",
+    "titulo": "Yeti de las Cumbres",
+    "alt": "Yeti de pelaje blanco.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/icg.webp",
+    "titulo": "Golem de Hielo",
+    "alt": "Golem de bloques de hielo.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/dsc.webp",
+    "titulo": "Escorpión de Arena",
+    "alt": "Escorpión gigante del desierto.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/dmn.webp",
+    "titulo": "Demonio de las Profundidades",
+    "alt": "Demonio de piel de lava con lanza.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/auto.webp",
+    "titulo": "Autómata",
+    "alt": "Autómata de bronce.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/bqn.webp",
+    "titulo": "Isolde, Reina de Escarcha",
+    "alt": "La Reina de Escarcha con su bastón.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/bph.webp",
+    "titulo": "Anubet, Faraón Eterno",
+    "alt": "El Faraón Eterno con su bastón.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   }
+  ]
+ },
+ {
+  "id": "armas-armaduras",
+  "titulo": "Armas y armaduras",
+  "items": [
+   {
+    "img": "/img/galeria/armas.webp",
+    "titulo": "Las armas de los héroes",
+    "alt": "Las armas de las cuatro clases, en fila.",
+    "figura": true,
+    "w": 1600,
+    "h": 931
+   },
+   {
+    "img": "/img/clases/guerrero.webp",
+    "titulo": "Armadura de placas del Guerrero",
+    "alt": "El Guerrero con su armadura de placas, su faldón rojo y la espada.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/clases/tanque.webp",
+    "titulo": "Armadura pesada y escudo del Tanque",
+    "alt": "El Tanque con armadura pesada, espada y escudo azul.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/clases/mago.webp",
+    "titulo": "Túnica y capa del Mago",
+    "alt": "El Mago con su túnica violeta, hombreras de metal, capa y bastón.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/clases/arquero.webp",
+    "titulo": "Cuero y placas azules del Arquero",
+    "alt": "El Arquero con su armadura de cuero y placas azules y el arco.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   }
+  ]
+ }
+]

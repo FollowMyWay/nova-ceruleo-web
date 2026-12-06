@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#0f1b2d"/><path d="M32 8 52 32 32 56 12 32Z" fill="none" stroke="#c49a55" stroke-width="4"/><path d="M32 20 42 32 32 44 22 32Z" fill="#5cbfe3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs>
+<linearGradient id="plata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7fb"/><stop offset=".48" stop-color="#c3cdd9"/><stop offset=".52" stop-color="#8e9cad"/><stop offset="1" stop-color="#d9e1ea"/></linearGradient>
+<linearGradient id="oro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a45c" stop-opacity="0"/><stop offset=".2" stop-color="#e7c97f"/><stop offset=".5" stop-color="#f6e2a8"/><stop offset=".8" stop-color="#e7c97f"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></linearGradient>
+<radialGradient id="nucleo"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#b8ecff"/><stop offset="1" stop-color="#3aa8dc"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#5cbfe3" stop-opacity=".55"/><stop offset=".45" stop-color="#2f7fb8" stop-opacity=".18"/><stop offset="1" stop-color="#0b1a33" stop-opacity="0"/></radialGradient>
+</defs><rect width="64" height="64" rx="12" fill="#0b1630"/>
+<circle cx="32" cy="32" r="22" fill="none" stroke="#c9a45c" stroke-width="2"/>
+<path d="M32.00,5.00 L33.86,27.51 L37.73,26.27 L36.49,30.14 L45.50,32.00 L36.49,33.86 L37.73,37.73 L33.86,36.49 L32.00,59.00 L30.14,36.49 L26.27,37.73 L27.51,33.86 L18.50,32.00 L27.51,30.14 L26.27,26.27 L30.14,27.51Z" fill="url(#plata)"/><path d="M32.00,18.00 L33.18,29.15 L35.17,28.83 L34.85,30.82 L39.70,32.00 L34.85,33.18 L35.17,35.17 L33.18,34.85 L32.00,46.00 L30.82,34.85 L28.83,35.17 L29.15,33.18 L24.30,32.00 L29.15,30.82 L28.83,28.83 L30.82,29.15Z" fill="url(#nucleo)"/></svg>

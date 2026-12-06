@@ -1,7 +1,10 @@
 {
   "noticias": [
-    {"fecha": "2026-11-04", "titulo": "Personajes: nueva pantalla de selección", "texto": "Elegí tu personaje viéndolo en 3D, con su clase, nivel y servidor. Borrar un personaje ahora pide confirmación y se puede recuperar durante 7 días."},
-    {"fecha": "2026-11-04", "titulo": "Arreglos: equipo, objetivos y habilidades", "texto": "Arrastrá objetos a su ranura para equiparlos (o clic derecho / doble clic). El clic sobre un monstruo lo selecciona también en las mazmorras, y las habilidades te dicen si falta objetivo o está fuera de alcance."},
-    {"fecha": "2026-11-04", "titulo": "Interfaz y controles estilo MMO clásico", "texto": "Minimapa redondo, barras de acción, chat con pestañas, inventario y personaje con el héroe en 3D. Controles W/S, A/D de costado, Q/E girar, F carrera automática y Z caminar."}
+    {"fecha": "2026-12-06", "etiqueta": "Sitio", "titulo": "Nuevo sitio oficial", "texto": "Renovamos la página de Nova Ceruleo: el mundo, las cuatro clases, las características del juego, una galería con imágenes del juego y esta sección de noticias para seguir el desarrollo."},
+    {"fecha": "2026-12-05", "etiqueta": "Versión en desarrollo", "titulo": "Héroes renovados y mazmorras Heroicas", "texto": "Armaduras nuevas y acero trabajado en los cuatro héroes, modo Heroico en la Cripta Nova y la Necrópolis Umbral, baúl en las posadas, esquiva y bloqueo. En pruebas: la elección de reino entre Aurora y Umbría y el combate entre reinos."},
+    {"fecha": "2026-12-05", "etiqueta": "Comunidad", "titulo": "La Alpha terminó", "texto": "Gracias a quienes la jugaron y nos ayudaron a probarla. La versión en desarrollo sigue en el navegador y con el lanzador para PC, con la misma cuenta."},
+    {"fecha": "2026-11-04", "etiqueta": "Versión en desarrollo", "titulo": "Personajes: nueva pantalla de selección", "texto": "Elegí tu personaje viéndolo en 3D, con su clase, nivel y servidor. Borrar un personaje ahora pide confirmación y se puede recuperar durante 7 días."},
+    {"fecha": "2026-11-04", "etiqueta": "Versión en desarrollo", "titulo": "Arreglos: equipo, objetivos y habilidades", "texto": "Arrastrá objetos a su ranura para equiparlos (o clic derecho / doble clic). El clic sobre un monstruo lo selecciona también en las mazmorras, y las habilidades te dicen si falta objetivo o está fuera de alcance."},
+    {"fecha": "2026-11-04", "etiqueta": "Versión en desarrollo", "titulo": "Interfaz y controles estilo MMO clásico", "texto": "Minimapa redondo, barras de acción, chat con pestañas, inventario y personaje con el héroe en 3D. Controles W/S, A/D de costado, Q/E girar, F carrera automática y Z caminar."}
   ]
 }

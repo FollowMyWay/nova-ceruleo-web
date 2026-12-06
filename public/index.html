@@ -3,92 +3,261 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nova Ceruleo</title>
-<meta name="description" content="Nova Ceruleo es un MMORPG isométrico de fantasía oscura que se juega en el navegador. La Alpha multijugador está en preparación.">
-<meta name="theme-color" content="#0f1b2d">
-<meta property="og:title" content="Nova Ceruleo">
-<meta property="og:description" content="MMORPG isométrico de fantasía oscura. La Alpha multijugador está en preparación.">
+<title>Nova Ceruleo · Un nuevo mundo está por despertar</title>
+<meta name="description" content="Nova Ceruleo es un MMORPG de fantasía medieval en desarrollo: dos reinos, una estrella caída, mazmorras, monstruos y cuatro clases. Próximamente.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#060d1c">
+<link rel="canonical" href="https://novaceruleo.org/">
+<meta property="og:site_name" content="Nova Ceruleo">
+<meta property="og:title" content="Nova Ceruleo · Un nuevo mundo está por despertar">
+<meta property="og:description" content="Nova Ceruleo es un MMORPG de fantasía medieval en desarrollo: dos reinos, una estrella caída, mazmorras, monstruos y cuatro clases. Próximamente.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="/img/puerto-aurora-ancho.webp">
+<meta property="og:url" content="https://novaceruleo.org/">
+<meta property="og:image" content="https://novaceruleo.org/img/redes.jpg">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IM+Fell+English:ital@0;1&display=swap">
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" href="/fonts/cinzel-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/alegreya-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=2">
 </head>
-<body>
-<a class="saltar" href="#mundo">Ir al contenido</a>
+<body class="pag-inicio">
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-estrella" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l1.6 9.4L24 12l-10.4 2.6L12 24l-1.6-9.4L0 12l10.4-2.6z"/></symbol>
+  <symbol id="i-brujula" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="14" stroke-opacity=".45"/><path d="M24 9l4.5 15L24 39l-4.5-15z" fill="currentColor" fill-opacity=".25"/><path d="M24 2v4M24 42v4M2 24h4M42 24h4"/></symbol>
+  <symbol id="i-espadas" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l22 22M6 8l22 22M8 6l-2 2M30 28l-4 4 6 6 4-4zM40 6L18 28M42 8L20 30M40 6l2 2M18 28l4 4-6 6-4-4z"/><path d="M33 39l4 4M15 39l-4 4"/></symbol>
+  <symbol id="i-calavera" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 5C14 5 8 12 8 21c0 6 3 10 7 12v6h18v-6c4-2 7-6 7-12 0-9-6-16-16-16z"/><circle cx="17.5" cy="22" r="4" fill="currentColor" fill-opacity=".35"/><circle cx="30.5" cy="22" r="4" fill="currentColor" fill-opacity=".35"/><path d="M24 27l-2 4h4zM20 39v4M24 39v4M28 39v4"/></symbol>
+  <symbol id="i-puerta" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 44V20C8 11 15 4 24 4s16 7 16 16v24z"/><path d="M14 44V21c0-6 4-11 10-11s10 5 10 11v23" fill="currentColor" fill-opacity=".18"/><path d="M24 10v34M14 26h20M14 34h20"/><path d="M4 44h40"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 4l17 6v12c0 11-7 19-17 22C14 41 7 33 7 22V10z"/><path d="M24 10l11 4v8c0 8-5 14-11 16-6-2-11-8-11-16v-8z" fill="currentColor" fill-opacity=".2"/><path d="M24 14v22M17 22h14"/></symbol>
+  <symbol id="i-nivel" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40l14-10 14 10M10 30l14-10 14 10M10 20l14-10 14 10"/><path d="M24 30v12" stroke-opacity=".5"/></symbol>
+  <symbol id="i-estandarte" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 4v42"/><path d="M12 7h26l-6 9 6 9H12" fill="currentColor" fill-opacity=".2"/><circle cx="12" cy="4" r="2" fill="currentColor"/></symbol>
+  <symbol id="i-grupo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="24" cy="15" r="6"/><path d="M13 40c0-8 5-13 11-13s11 5 11 13"/><circle cx="10" cy="19" r="4.5" stroke-opacity=".6"/><path d="M3 38c0-6 3-10 7-10 2 0 3.5.8 5 2" stroke-opacity=".6"/><circle cx="38" cy="19" r="4.5" stroke-opacity=".6"/><path d="M45 38c0-6-3-10-7-10-2 0-3.5.8-5 2" stroke-opacity=".6"/></symbol>
+  <symbol id="i-navegador" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="8" width="40" height="30" rx="2"/><path d="M4 15h40M9 11.5h2M14 11.5h2M18 44h12M24 38v6"/><path d="M20 22l9 5-9 5z" fill="currentColor" fill-opacity=".35"/></symbol>
+  <symbol id="i-descarga" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6v24M15 21l9 9 9-9"/><path d="M6 32v8h36v-8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 10h36v22H22l-9 8v-8H6z"/><path d="M14 19h20M14 25h12" stroke-opacity=".6"/></symbol>
+  <symbol id="i-video" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="10" width="40" height="28" rx="4"/><path d="M20 18l10 6-10 6z" fill="currentColor" fill-opacity=".35"/></symbol>
+  <symbol id="i-pergamino" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6h26v32a4 4 0 01-4 4H10"/><path d="M12 6a4 4 0 00-4 4v28a4 4 0 004 4 4 4 0 004-4V10a4 4 0 00-4-4z" fill="currentColor" fill-opacity=".15"/><path d="M20 14h12M20 20h12M20 26h8" stroke-opacity=".6"/></symbol>
+  <symbol id="i-imagen" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="8" width="40" height="32" rx="2"/><path d="M4 34l12-12 10 10 6-6 12 12"/><circle cx="33" cy="17" r="3.5"/></symbol>
+  <symbol id="i-cofre" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 20c0-7 5-12 12-12h12c7 0 12 5 12 12v20H6z"/><path d="M6 22h36" /><rect x="20" y="18" width="8" height="10" rx="1" fill="currentColor" fill-opacity=".3"/><path d="M14 8v32M34 8v32" stroke-opacity=".5"/></symbol>
+</svg>
+<a class="saltar" href="#contenido">Ir al contenido</a>
 
-<header class="portada">
-  <img class="portada-fondo" src="/img/puerto-aurora-ancho.webp" alt="" width="1100" height="380">
-  <div class="portada-texto">
-    <h1>Nova Ceruleo</h1>
-    <p class="bajada">Un MMORPG isométrico de fantasía oscura que se juega en el navegador. Ciudades portuarias, desiertos, cumbres heladas y criptas que no deberían haberse abierto.</p>
+<header class="cabecera">
+  <div class="cabecera-in">
+    <a class="marca" href="/" aria-label="Nova Ceruleo · Inicio"><img src="/img/logo-h.svg" alt="Nova Ceruleo" width="232" height="28"></a>
+    <nav class="menu" aria-label="Secciones">
+      <ul>
+        <li><a href="/" aria-current="page">Inicio</a></li>
+        <li><a href="/mundo/">El mundo</a></li>
+        <li><a href="/clases/">Clases</a></li>
+        <li><a href="/caracteristicas/">Características</a></li>
+        <li><a href="/galeria/">Galería</a></li>
+        <li><a href="/noticias/">Noticias</a></li>
+        <li><a href="/comunidad/">Comunidad</a></li>
+      </ul>
+    </nav>
+    <a class="boton boton-chico cabecera-cta" href="/#probar">Probar<span class="solo-ancho"> la versión en desarrollo</span></a>
   </div>
-  <nav class="carteles" aria-label="Secciones">
-    <a href="#mundo">El mundo</a>
-    <a href="#clases">Clases</a>
-    <a href="#alpha">Alpha</a>
-  </nav>
 </header>
 
-<main>
-  <section id="mundo" class="bloque">
-    <h2>El mundo</h2>
-    <p class="intro">Todo lo que se ve en Nova Ceruleo está dibujado por el propio juego, cuadro a cuadro: sin modelos ni sprites externos. Estas son algunas de sus regiones.</p>
+<main id="contenido">
+<section class="portada" aria-labelledby="portada-titulo">
+  <img class="portada-fondo" src="/img/portada.webp" srcset="/img/portada-1280.webp 1280w, /img/portada.webp 2240w" sizes="100vw" alt="" width="2240" height="1260" fetchpriority="high">
+  <div class="portada-luz" aria-hidden="true"></div>
+  <div class="chispas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="portada-in">
+    <h1 id="portada-titulo" class="oculto">Nova Ceruleo</h1>
+    <img class="portada-logo" src="/img/logo.svg" alt="Nova Ceruleo" width="1134" height="392">
+    <p class="portada-lema">Un nuevo mundo está por despertar</p>
+    <p class="sello">Próximamente</p>
+    <p class="portada-texto">Hace trescientos años cayó del cielo una estrella azul, el Cerúleo. Desde entonces dos reinos nacidos del mismo pueblo pelean por su corazón. Nova Ceruleo es un MMORPG de fantasía medieval que hoy está en desarrollo.</p>
+    <div class="botones">
+      <a class="boton" href="/mundo/">Descubrí el mundo <span class="flecha" aria-hidden="true"></span></a>
+      <a class="boton boton-sec" href="#probar">Probar la versión en desarrollo</a>
+    </div>
+  </div>
+  <a class="bajar" href="#mundo">Descubrir</a>
+</section>
 
-    <article class="zona">
-      <img src="/img/puerto-aurora.webp" alt="La plaza de Puerto Aurora, con la posada, la alquimista y los carteles del gremio." width="720" height="380" loading="lazy">
+<section class="seccion" id="mundo" aria-labelledby="universo-titulo">
+  <div class="seccion-in">
+    <div class="titulo revelar">
+      <p class="antetitulo">El universo</p>
+      <h2 id="universo-titulo">La tierra nueva del azul</h2>
+      <p>Las astillas de la estrella cambiaron la tierra donde cayeron y despertaron la magia en la gente. A los tocados por el azul los llaman ceruleanos. Vos vas a ser uno de ellos.</p>
+    </div>
+    <div class="bloque revelar">
+      <figure class="marco"><img src="/img/mundo/puerto-aurora.webp" srcset="/img/mundo/puerto-aurora-800.webp 800w, /img/mundo/puerto-aurora.webp 1600w" sizes="(max-width: 980px) 92vw, 40vw" alt="Puerto Aurora vista desde lo alto: murallas, torres, la plaza y los tejados de la ciudad." width="1600" height="900" loading="lazy"></figure>
       <div>
-        <h3>Puerto Aurora <span class="placa">Zona segura</span></h3>
-        <p>La ciudad donde empieza todo. Gremio, posada, herrería y alquimista alrededor de una plaza de adoquines. Acá se aceptan misiones, se repara el equipo y se vende el botín.</p>
+        <h3>Puerto Aurora y el Reino de Aurora</h3>
+        <p>Todo empieza en la capital del Reino de Aurora, sobre la costa del oeste: el gremio, las posadas, la herrería, el bazar y la catedral. Más allá de sus murallas esperan llanuras, ruinas, un cementerio que no descansa, tierras que arden, cumbres heladas y las dunas del desierto.</p>
+        <p>Bajo tierra, la Cripta Nova y la Necrópolis Umbral guardan a sus jefes piso por piso.</p>
+        <a class="boton boton-sec" href="/mundo/">Conocer el mundo <span class="flecha" aria-hidden="true"></span></a>
       </div>
-    </article>
+    </div>
+  </div>
+</section>
 
-    <article class="zona">
-      <img src="/img/cementerio-maldito.webp" alt="Un grupo de esqueletos guerreros y arqueros rodea al jugador en el Cementerio Maldito." width="720" height="380" loading="lazy">
-      <div>
-        <h3>Cementerio Maldito</h3>
-        <p>Tumbas abiertas, velas que no se apagan y esqueletos que salen en oleadas. El primer lugar donde conviene no ir solo.</p>
+<section class="seccion seccion-oscura" id="clases" aria-labelledby="clases-titulo">
+  <div class="seccion-in">
+    <div class="titulo revelar">
+      <p class="antetitulo">Cuatro caminos</p>
+      <h2 id="clases-titulo">Elegí tu clase</h2>
+      <p>Cada clase pelea a su manera, con sus armas, sus habilidades y tres ramas de especialización.</p>
+    </div>
+    <div class="clases-cartas revelar">
+      <a class="carta tono-guerrero" href="/clases/#guerrero"><img src="/img/clases/guerrero.webp" alt="" width="600" height="900" loading="lazy"><h3>Guerrero</h3><p class="rol">Cuerpo a cuerpo · daño</p><p>Siete tipos de arma y combos devastadores.</p></a>
+      <a class="carta tono-tanque" href="/clases/#tanque"><img src="/img/clases/tanque.webp" alt="" width="600" height="900" loading="lazy"><h3>Tanque</h3><p class="rol">Escudo · defensa</p><p>Aguanta el castigo para que el grupo pueda pelear.</p></a>
+      <a class="carta tono-mago" href="/clases/#mago"><img src="/img/clases/mago.webp" alt="" width="600" height="900" loading="lazy"><h3>Mago</h3><p class="rol">Magia · fuego, hielo y apoyo</p><p>Lee la luz de las astillas y la convierte en hechizos.</p></a>
+      <a class="carta tono-arquero" href="/clases/#arquero"><img src="/img/clases/arquero.webp" alt="" width="600" height="900" loading="lazy"><h3>Arquero</h3><p class="rol">Distancia · rastreo</p><p>Precisión, trampas y un compañero salvaje.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="rasgos-titulo">
+  <div class="seccion-in">
+    <div class="titulo revelar">
+      <p class="antetitulo">El juego</p>
+      <h2 id="rasgos-titulo">Lo que te espera</h2>
+    </div>
+    <div class="rasgos revelar">
+      <a class="tarjeta" href="/caracteristicas/#exploracion"><svg class="ico"><use href="#i-brujula"/></svg><h3>Exploración</h3><p>Dos ciudades y siete regiones salvajes, cada una con sus monstruos y sus jefes, de la costa a las dunas.</p><span class="mas">Ver más <span class="flecha"></span></span></a>
+      <a class="tarjeta" href="/caracteristicas/#combate"><svg class="ico"><use href="#i-espadas"/></svg><h3>Combate</h3><p>Golpes que entran en el impacto de cada animación, esquiva, bloqueo y habilidades por rama.</p><span class="mas">Ver más <span class="flecha"></span></span></a>
+      <a class="tarjeta" href="/caracteristicas/#mazmorras"><svg class="ico"><use href="#i-puerta"/></svg><h3>Mazmorras</h3><p>Dos mazmorras de varios pisos con jefes, y un modo Heroico para los más fuertes.</p><span class="mas">Ver más <span class="flecha"></span></span></a>
+      <a class="tarjeta" href="/caracteristicas/#progresion"><svg class="ico"><use href="#i-nivel"/></svg><h3>Progresión</h3><p>Hasta el nivel 50, atributos, ramas de especialización y equipo de cuatro rarezas.</p><span class="mas">Ver más <span class="flecha"></span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion-piedra" id="alpha" aria-labelledby="estado-titulo">
+  <div class="seccion-in">
+    <div class="titulo revelar">
+      <p class="antetitulo">Estado del desarrollo</p>
+      <h2 id="estado-titulo">Nova Ceruleo está en desarrollo</h2>
+      <p>No hay fecha de lanzamiento. Lo que ya existe se puede probar; lo que viene lo vamos a contar en las noticias.</p>
+    </div>
+    <div class="estado revelar">
+      <div class="tarjeta">
+        <h3>Hoy, en la versión en desarrollo <span class="etiqueta etiqueta-hoy">Se puede probar</span></h3>
+        <ul class="lista">
+          <li>Cuatro clases con tres ramas de habilidades cada una</li>
+          <li>Puerto Aurora, Zahir y siete regiones con monstruos, campamentos y jefes</li>
+          <li>La Cripta Nova y la Necrópolis Umbral, con modo Heroico</li>
+          <li>Equipo, mochila, baúl, misiones y progresión hasta el nivel 50</li>
+          <li>Mundo compartido en pruebas: otros jugadores y chat en tiempo real</li>
+        </ul>
       </div>
-    </article>
-
-    <article class="zona">
-      <img src="/img/cumbres-heladas.webp" alt="Pinos nevados y cristales de hielo en las Cumbres Heladas." width="720" height="380" loading="lazy">
-      <div>
-        <h3>Cumbres Heladas</h3>
-        <p>Nieve, pinos y cristales de hielo. Más allá esperan Zahir y las Dunas del Ocaso, y bajo tierra, la Cripta Nova y la Necrópolis Umbral.</p>
+      <div class="tarjeta">
+        <h3>Lo que viene <span class="etiqueta etiqueta-prox">Próximamente</span></h3>
+        <ul class="lista">
+          <li>El continente completo: el Reino de Umbría y su capital, Valdeceniza</li>
+          <li>La Frontera, la Grieta y tres fortalezas para conquistar</li>
+          <li>Pueblos nuevos en los dos reinos y viaje rápido entre ellos</li>
+          <li>Guerra entre reinos en todo el mapa</li>
+          <li>Más información próximamente</li>
+        </ul>
       </div>
-    </article>
-  </section>
+    </div>
+  </div>
+</section>
 
-  <section id="clases" class="bloque">
-    <h2>Clases</h2>
-    <dl class="clases">
-      <div><dt>Guerrero</dt><dd>Espada, martillo, espadón, armas gemelas o lanza. Combos de varios golpes en el cuerpo a cuerpo.</dd></div>
-      <div><dt>Tanque</dt><dd>Escudo y armadura pesada. Aguanta el castigo para que el grupo pueda pelear.</dd></div>
-      <div><dt>Mago</dt><dd>Báculo y hechizos a distancia, con combos de ataques propios.</dd></div>
-      <div><dt>Arquero</dt><dd>Arco y flechas. Ataca desde lejos, con la flecha sincronizada con cada disparo.</dd></div>
-    </dl>
-  </section>
+<section class="seccion" id="probar" aria-labelledby="probar-titulo">
+  <div class="seccion-in probar">
+    <div class="revelar">
+      <p class="antetitulo">Versión en desarrollo</p>
+      <h2 id="probar-titulo" class="h2">Preparate para una nueva aventura</h2>
+      <p class="bajada">Si querés ver cómo avanza, podés entrar a la versión en desarrollo. Es una versión de prueba: puede tener errores y todo puede cambiar antes del lanzamiento.</p>
+    </div>
+    <div class="probar-opciones revelar">
+      <div class="tarjeta opcion">
+        <svg class="ico"><use href="#i-navegador"/></svg>
+        <div>
+          <h3>En el navegador</h3>
+          <p>Sin instalar nada, desde una computadora. La primera carga tarda un poco.</p>
+          <a class="boton boton-chico" href="/3d/">Abrir en el navegador</a>
+        </div>
+      </div>
+      <div class="tarjeta opcion">
+        <svg class="ico"><use href="#i-descarga"/></svg>
+        <div>
+          <h3>Lanzador para PC</h3>
+          <p>Para Windows y Linux. Se actualiza solo cada vez que lo abrís.</p>
+          <a class="boton boton-chico boton-sec" href="/descarga/">Descargar el lanzador</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <section id="alpha" class="bloque">
-    <h2>Alpha multijugador</h2>
-    <p class="intro">Hoy Nova Ceruleo se juega en modo individual. Estamos construyendo el modo en línea por etapas; esto es lo que ya está hecho y lo que falta.</p>
-    <ol class="etapas">
-      <li class="hecho"><strong>Servidor propio</strong> Conexiones, sesiones y copias de seguridad de la base de datos.</li>
-      <li class="hecho"><strong>Cuentas</strong> Registro e ingreso con contraseñas cifradas.</li>
-      <li class="hecho"><strong>Personajes en el servidor</strong> Crear, elegir y borrar personajes guardados en línea.</li>
-      <li class="hecho"><strong>Mundo compartido</strong> Varios jugadores en el mismo mapa, viéndose y moviéndose en tiempo real.</li>
-      <li class="hecho"><strong>Cliente conectado</strong> El juego entra en línea y se reconecta sin perder personaje ni posición.</li>
-      <li class="pendiente"><strong>Alpha cerrada</strong> En preparación. El registro todavía no está abierto.</li>
-    </ol>
-    <p class="nota">Los personajes del modo individual se quedan en tu equipo: el modo en línea no los toca.</p>
-  </section>
+<section class="seccion seccion-oscura" aria-labelledby="noticias-titulo">
+  <div class="seccion-in">
+    <div class="titulo revelar">
+      <p class="antetitulo">Novedades</p>
+      <h2 id="noticias-titulo">Últimas noticias</h2>
+    </div>
+    <div class="noticias revelar">
+<article class="noticia">
+  <time datetime="2026-12-06">6 de diciembre de 2026</time>
+  <span class="etiqueta">Sitio</span>
+  <h3>Nuevo sitio oficial</h3>
+  <p>Renovamos la página de Nova Ceruleo: el mundo, las cuatro clases, las características del juego, una galería con imágenes del juego y esta sección de noticias para seguir el desarrollo.</p>
+</article>
+<article class="noticia">
+  <time datetime="2026-12-05">5 de diciembre de 2026</time>
+  <span class="etiqueta">Versión en desarrollo</span>
+  <h3>Héroes renovados y mazmorras Heroicas</h3>
+  <p>Armaduras nuevas y acero trabajado en los cuatro héroes, modo Heroico en la Cripta Nova y la Necrópolis Umbral, baúl en las posadas, esquiva y bloqueo. En pruebas: la elección de reino entre Aurora y Umbría y el combate entre reinos.</p>
+</article>
+<article class="noticia">
+  <time datetime="2026-12-05">5 de diciembre de 2026</time>
+  <span class="etiqueta">Comunidad</span>
+  <h3>La Alpha terminó</h3>
+  <p>Gracias a quienes la jugaron y nos ayudaron a probarla. La versión en desarrollo sigue en el navegador y con el lanzador para PC, con la misma cuenta.</p>
+</article>
+    </div>
+    <p data-x="centro"><a class="boton boton-sec" href="/noticias/">Todas las noticias <span class="flecha" aria-hidden="true"></span></a></p>
+  </div>
+</section>
+
+<section class="llamado" aria-labelledby="llamado-titulo">
+  <img class="llamado-fondo" src="/img/mundo/llamado.webp" alt="" width="1600" height="900" loading="lazy">
+  <h2 id="llamado-titulo">El Cerúleo sigue latiendo</h2>
+  <p>Seguí el desarrollo de Nova Ceruleo. Los canales de la comunidad se abren próximamente.</p>
+  <div class="botones">
+    <a class="boton" href="/comunidad/">Comunidad</a>
+    <a class="boton boton-sec" href="/noticias/">Noticias</a>
+  </div>
+</section>
+
 </main>
 
 <footer class="pie">
-  <p>Nova Ceruleo · sitio oficial</p>
+  <div class="pie-in">
+    <div class="pie-marca">
+      <img src="/img/logo-h.svg" alt="Nova Ceruleo" width="232" height="28" loading="lazy">
+      <p>Un MMORPG de fantasía medieval en desarrollo. Todo lo que se muestra en este sitio sale del juego tal como está hoy y puede cambiar.</p>
+      <p class="sello-pie">Próximamente</p>
+    </div>
+    <nav class="pie-nav" aria-label="Sitio">
+      <h2>Explorar</h2>
+      <ul>
+        <li><a href="/mundo/">El mundo</a></li>
+        <li><a href="/clases/">Clases</a></li>
+        <li><a href="/caracteristicas/">Características</a></li>
+        <li><a href="/galeria/">Galería</a></li>
+      </ul>
+    </nav>
+    <nav class="pie-nav" aria-label="Novedades">
+      <h2>Seguir el desarrollo</h2>
+      <ul>
+        <li><a href="/noticias/">Noticias</a></li>
+        <li><a href="/comunidad/">Comunidad</a></li>
+        <li><a href="/#probar">Versión en desarrollo</a></li>
+        <li><a href="/descarga/">Lanzador para PC</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="pie-legal">Nova Ceruleo · sitio oficial · 2026</p>
 </footer>
 </body>
 </html>
