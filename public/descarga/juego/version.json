@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.14-b080920",
-  "commit": "b08092006dd37845db3c91222165020f8cdcf53b",
+  "version": "2026.12.14-40db673",
+  "commit": "40db67311dd173aaf2f706139412794ea15cea50",
   "branch": "personajes-ia2",
-  "fecha": "2026-12-14T22:49:38.914Z",
+  "fecha": "2026-12-14T23:51:50.037Z",
   "file": "NovaCeruleo.pck",
   "parts": 26,
   "part_size": 20971520,
-  "size": 538799240,
-  "sha256": "b6d485dc06f933978249430fecfefbb5292b5c6f8bf0114c3ee246b0d61acb15",
-  "anterior": "b000153d5a9281948f7e7907a458d691afa9c706"
+  "size": 538835660,
+  "sha256": "b8955bfcf3891b9092c47f337cd65a299236be6ce9854d7881f76d4b620684d6",
+  "anterior": "b08092006dd37845db3c91222165020f8cdcf53b"
 }
