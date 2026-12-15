@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.15-576f5cc",
-  "commit": "576f5cc459030b7030bdb5cde4757911d7024ef6",
-  "branch": "castillos-asedio",
-  "fecha": "2026-12-15T02:14:58.633Z",
+  "version": "2026.12.15-97b7142",
+  "commit": "97b7142d97d8b7cf95a2308de50fbcb4a537d72d",
+  "branch": "personajes-ia2",
+  "fecha": "2026-12-15T05:27:05.200Z",
   "file": "NovaCeruleo.pck",
   "parts": 28,
   "part_size": 20971520,
-  "size": 568664244,
-  "sha256": "5961d7fa22bef123b3094e82a284666fda1dd65420c42fe8efe0fd48b5ff5a59",
-  "anterior": "40db67311dd173aaf2f706139412794ea15cea50"
+  "size": 585151216,
+  "sha256": "19a1572f68866c3462f797c707bce7246752fc4a080073dbf1b2b5b0fec150b8",
+  "anterior": "576f5cc459030b7030bdb5cde4757911d7024ef6"
 }
