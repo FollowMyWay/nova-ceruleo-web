@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.16-8f9bfd8",
-  "commit": "8f9bfd8451714c1eb7e9bd743cd7b3ac09f7251c",
-  "branch": "sets-arquero",
-  "fecha": "2026-12-16T17:43:43.287Z",
+  "version": "2026.12.16-9f31565",
+  "commit": "9f31565dd12142cdf48c5c8db77de33db202fd74",
+  "branch": "tanque-escudos-realistas",
+  "fecha": "2026-12-16T19:32:58.812Z",
   "file": "NovaCeruleo.pck",
-  "parts": 30,
+  "parts": 37,
   "part_size": 20971520,
-  "size": 618741836,
-  "sha256": "c0327dd024b2b28f52e046e653df75c21511c86d008aa5f5fd584379c7372a68",
-  "anterior": "f931470457480cc2894965b5c34042337cf903ee"
+  "size": 765174692,
+  "sha256": "923d78eb9be0ab1b01f581f20d48241e893e8216512fdff30a8e27a5c6f95cb8",
+  "anterior": "8f9bfd8451714c1eb7e9bd743cd7b3ac09f7251c"
 }
