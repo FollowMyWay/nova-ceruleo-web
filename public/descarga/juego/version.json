@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.16-f931470",
-  "commit": "f931470457480cc2894965b5c34042337cf903ee",
-  "branch": "publicar-editor",
-  "fecha": "2026-12-16T08:01:02.169Z",
+  "version": "2026.12.16-8f9bfd8",
+  "commit": "8f9bfd8451714c1eb7e9bd743cd7b3ac09f7251c",
+  "branch": "sets-arquero",
+  "fecha": "2026-12-16T17:43:43.287Z",
   "file": "NovaCeruleo.pck",
-  "parts": 29,
+  "parts": 30,
   "part_size": 20971520,
-  "size": 601845504,
-  "sha256": "ad998e228bd8482ff1debb4c254d10237afc6a915bbac2852eb207f14f31561b",
-  "anterior": "10d69c548a9c3efe454464372d5be7133e438ff8"
+  "size": 618741836,
+  "sha256": "c0327dd024b2b28f52e046e653df75c21511c86d008aa5f5fd584379c7372a68",
+  "anterior": "f931470457480cc2894965b5c34042337cf903ee"
 }
