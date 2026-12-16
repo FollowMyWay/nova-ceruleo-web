@@ -1,5 +1,6 @@
 {
   "noticias": [
+    {"fecha": "2026-12-15", "etiqueta": "Versión en desarrollo", "titulo": "Monturas y un continente reorganizado", "texto": "Los establos de Puerto Aurora y Valdeceniza ofrecen tres monturas: el Tharnok, la Aelyra y el Vorgrath. Además, la Frontera quedó entre dos ríos: se entra por cuatro puentes que terminan en fortines con bandera, y detrás de cada uno hay un campamento para reaparecer."},
     {"fecha": "2026-12-06", "etiqueta": "Sitio", "titulo": "Nuevo sitio oficial", "texto": "Renovamos la página de Nova Ceruleo: el mundo, las cuatro clases, las características del juego, una galería con imágenes del juego y esta sección de noticias para seguir el desarrollo."},
     {"fecha": "2026-12-05", "etiqueta": "Versión en desarrollo", "titulo": "Héroes renovados y mazmorras Heroicas", "texto": "Armaduras nuevas y acero trabajado en los cuatro héroes, modo Heroico en la Cripta Nova y la Necrópolis Umbral, baúl en las posadas, esquiva y bloqueo. En pruebas: la elección de reino entre Aurora y Umbría y el combate entre reinos."},
     {"fecha": "2026-12-05", "etiqueta": "Comunidad", "titulo": "La Alpha terminó", "texto": "Gracias a quienes la jugaron y nos ayudaron a probarla. La versión en desarrollo sigue en el navegador y con el lanzador para PC, con la misma cuenta."},

@@ -195,6 +195,38 @@
   ]
  },
  {
+  "id": "monturas",
+  "titulo": "Monturas",
+  "items": [
+   {
+    "img": "/img/mundo/montura-grupo.webp",
+    "titulo": "Las cuatro monturas",
+    "alt": "Un Tharnok, una Aelyra, un Vorgrath y un Haldrum con sus jinetes en el camino de los Llanos de Aurora."
+   },
+   {
+    "img": "/img/mundo/montura-tharnok.webp",
+    "titulo": "Tharnok, bestia de carga",
+    "alt": "Un guerrero montado en un Tharnok, una bestia acorazada con cuernos, en el camino de los Llanos."
+   },
+   {
+    "img": "/img/mundo/montura-aelyra.webp",
+    "titulo": "Aelyra, raptor de cresta",
+    "alt": "Una arquera montada en una Aelyra, un raptor azul, junto a la laguna del Oasis en las Arenas de Zahir."
+   },
+   {
+    "img": "/img/mundo/montura-vorgrath.webp",
+    "titulo": "Vorgrath, bestia de guerra",
+    "alt": "Un tanque montado en un Vorgrath sobre el puente de piedra del Fortín Norte del Alba, al atardecer."
+   },
+   {
+    "img": "/img/mundo/montura-haldrum.webp",
+    "titulo": "Haldrum, mamut de carga",
+    "alt": "Un mago montado en un Haldrum, un mamut lanudo, en la nieve del Espolón de Escarcha.",
+    "prox": true
+   }
+  ]
+ },
+ {
   "id": "criaturas",
   "titulo": "Criaturas",
   "items": [

@@ -125,8 +125,16 @@ def miniaturas():
             guardar(im, 'galeria/t/' + Path(it['img']).stem + '.webp', q=72)
 
 
+def monturas():
+    """Monturas (15/12/2026): escenas/<montura>.png del modo --fotos-monturas del juego → mundo/montura-<montura>.webp"""
+    for n in ['tharnok', 'aelyra', 'vorgrath', 'haldrum', 'grupo']:
+        escena(n, f'mundo/montura-{n}.webp', extra=[800])
+
+
 if __name__ == '__main__':
     if len(sys.argv) > 2 and sys.argv[2] == 'miniaturas':
         miniaturas()
+    elif len(sys.argv) > 2 and sys.argv[2] == 'monturas':
+        monturas(); miniaturas()
     else:
         main(); miniaturas()
