@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.16-9f31565",
-  "commit": "9f31565dd12142cdf48c5c8db77de33db202fd74",
-  "branch": "tanque-escudos-realistas",
-  "fecha": "2026-12-16T19:32:58.812Z",
+  "version": "2026.12.17-f75c3a7",
+  "commit": "f75c3a7c8fa722fe96ca9f11f77b00065b0a7e14",
+  "branch": "personajes-ia2",
+  "fecha": "2026-12-17T02:57:00.782Z",
   "file": "NovaCeruleo.pck",
-  "parts": 37,
+  "parts": 38,
   "part_size": 20971520,
-  "size": 765174692,
-  "sha256": "923d78eb9be0ab1b01f581f20d48241e893e8216512fdff30a8e27a5c6f95cb8",
-  "anterior": "8f9bfd8451714c1eb7e9bd743cd7b3ac09f7251c"
+  "size": 792233384,
+  "sha256": "943a99599e012405d5f7bf8b9f9a65cb89163192ba2e5cf7ccce56e09b1a5d09",
+  "anterior": "9f31565dd12142cdf48c5c8db77de33db202fd74"
 }
