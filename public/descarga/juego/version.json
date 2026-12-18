@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.17-117d244",
-  "commit": "117d244363b266cb611bd4df155d01664b62cf90",
-  "branch": "guerrero-ramas",
-  "fecha": "2026-12-17T19:31:41.251Z",
+  "version": "2026.12.18-200aaa0",
+  "commit": "200aaa00e0f8ea306c5be1d4d384e37976983d3d",
+  "branch": "personajes-ia2",
+  "fecha": "2026-12-18T00:25:57.923Z",
   "file": "NovaCeruleo.pck",
-  "parts": 39,
+  "parts": 45,
   "part_size": 20971520,
-  "size": 798236936,
-  "sha256": "911e10af67d25a987628533e65e13efc2134b11d73aa2ec00006231aaf83b872",
-  "anterior": "00101d91759915e3a4617917537955ff9d826917"
+  "size": 937471308,
+  "sha256": "24881bb80a7a06fcc4b1b70a90444425a79b0aa7c06679fc59f3ab3098427eb0",
+  "anterior": "117d244363b266cb611bd4df155d01664b62cf90"
 }
