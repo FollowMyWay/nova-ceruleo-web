@@ -1,15 +1,15 @@
 {
-  "fecha": "2026-12-22T01:41:30.758Z",
+  "fecha": "2026-12-22T18:36:48.327Z",
   "files": {
     "NovaCeruleo-Lanzador-Windows.zip": {
-      "parts": 2,
-      "size": 37852068,
-      "sha256": "766b3e3d8a5c406530619623125674c3ca08b63df6582d3647c843f8c34c6f2f"
+      "parts": 3,
+      "size": 43674012,
+      "sha256": "b8ce0ecf18d255cbc1ece906435639cbcce0dd938223732357aac8e832390df1"
     },
     "NovaCeruleo-Lanzador-Linux.zip": {
       "parts": 2,
-      "size": 28281721,
-      "sha256": "b814fbba57c5bb9fab9c4696115d5a03c5ce7111a7bf241eeb64b199538ad481"
+      "size": 34052551,
+      "sha256": "2a0470103f39288817f551e00f7259a023e77a6440b34a0ab8f2b3c1e3622d1e"
     }
   }
 }
