@@ -32,6 +32,18 @@ y las miniaturas de la galería. Solo miniaturas: `python3 tools/imagenes.py - m
 `node tools/servir.mjs` y abrir http://localhost:8080 — aplica `public/_headers` (CSP incluida) y la página 404 igual que
 Cloudflare.
 
+## Avisos en Discord
+
+Cuando cambia `public/descarga/juego/version.json`, la primera visita a una página del sitio publica la versión nueva en
+#actualizaciones-en-vivo. Lo hace `functions/aviso.gif.js`, la única ruta con código (`public/_routes.json`).
+
+- **Antes de publicar el cliente**, agregar la versión a `public/novedades.json` y subirla en el mismo push: `commit` (7 letras
+  o más), `titulo`, y las listas `nuevo`, `cambios` y `arreglos`, escritas para jugadores. Sin eso sale un aviso genérico.
+- Cada versión se avisa una sola vez. El aviso ya publicado no se corrige desde acá.
+- Producción necesita el secreto `DISCORD_WEBHOOK` y la base D1 `AVISOS` (`tools/avisos.sql`). La dirección del webhook
+  no va nunca en archivos ni en chats. Las vistas previas no los tienen y no avisan.
+- Probar: `node --test tests/*.mjs`.
+
 ## Rutas que no se tocan desde acá
 
 `/3d/` (lo publica `tools/godot_web_publish.js` del repositorio del juego), `/descarga/juego/` y `/descarga/lanzador/`

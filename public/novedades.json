@@ -1,0 +1,22 @@
+{
+  "versiones": [
+    {
+      "commit": "24852ec",
+      "titulo": "Movimiento nuevo y una zona inicial más ordenada",
+      "resumen": "Ya se puede jugar la última versión. El lanzador se actualiza solo al abrirlo.",
+      "nuevo": [
+        "Movimiento renovado: ahora podés retroceder mientras pegás.",
+        "Golpes nuevos: estocada de lanza, escudazo del Tanque y agarre del Guerrero."
+      ],
+      "cambios": [
+        "Todos los atributos crecen al subir de nivel, y con ellos la vida y el maná.",
+        "Zona inicial ordenada por territorios: cada lugar tiene su criatura y el nivel que le corresponde.",
+        "Equipo de reino de Aurora: el Guerrero y el Tanque cambian ataque y vida para quedar parejos con Umbría."
+      ],
+      "arreglos": [
+        "Los brazos ya no quedan metidos dentro de la armadura.",
+        "Ya no aparecen jefes ni criaturas de otro nivel en las puertas de la zona inicial."
+      ]
+    }
+  ]
+}
