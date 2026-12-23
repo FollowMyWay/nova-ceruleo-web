@@ -43,6 +43,7 @@ Cuando cambia `public/descarga/juego/version.json`, la primera visita a una pág
 - Producción necesita el secreto `DISCORD_WEBHOOK` y la base D1 `AVISOS` (`tools/avisos.sql`). La dirección del webhook
   no va nunca en archivos ni en chats. Las vistas previas no los tienen y no avisan.
 - Probar: `node --test tests/*.mjs`.
+- `novaceruleo.org/discord` lleva a la invitación vigente (`public/_redirects`). La usan el lanzador y el juego.
 
 ## Rutas que no se tocan desde acá
 
