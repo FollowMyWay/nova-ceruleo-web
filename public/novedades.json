@@ -1,6 +1,31 @@
 {
   "versiones": [
     {
+      "commit": "a36ee1d",
+      "titulo": "Ropa nueva para las cuatro clases y una interfaz renovada",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador. Para ver el botón de Discord en el lanzador, volvé a descargarlo una vez desde la página.",
+      "nuevo": [
+        "Ropa nueva para el Guerrero, el Tanque, el Mago y el Arquero: todos los conjuntos tienen otro diseño, con capas que se mueven.",
+        "Regalo para quienes ya están probando el juego: la ropa y las armas del Pionero del Alba. Llega al Correo de la mochila y se usa desde la pestaña Skins.",
+        "Botón de Discord en el lanzador, en la entrada y en el menú de Esc.",
+        "Cámara detrás del personaje. Si preferís la vista de antes, se cambia en Opciones.",
+        "Registro de combate: muestra el daño y con qué habilidad se hizo."
+      ],
+      "cambios": [
+        "Interfaz nueva, con marcos de metal y cuero.",
+        "Dos barras de habilidades, del 1 al 9. La de arriba se usa con Shift.",
+        "Las ventanas se pueden mover y quedan donde las dejás. Con doble clic en el título vuelven a su lugar.",
+        "Con S el personaje siempre retrocede mirando al frente.",
+        "Posturas más naturales al estar parado, caminar y correr."
+      ],
+      "arreglos": [
+        "El chat ya no cambia de tamaño con los mensajes largos.",
+        "Las ventanas ya no tapan la barra de habilidades.",
+        "El filo del hacha apunta hacia donde pega.",
+        "Ya no hay personajes que se deslizan por las ciudades."
+      ]
+    },
+    {
       "commit": "24852ec",
       "titulo": "Movimiento nuevo y una zona inicial más ordenada",
       "resumen": "Ya se puede jugar la última versión. El lanzador se actualiza solo al abrirlo.",
