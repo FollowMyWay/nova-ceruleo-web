@@ -1,6 +1,27 @@
 {
   "versiones": [
     {
+      "commit": "71f0004",
+      "titulo": "Recolectar ahora se ve y se escucha",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Animaciones propias para el pico, el martillo, el hacha y la hoz, con la herramienta en la mano.",
+        "Sonidos reales al picar mineral, tallar piedra, talar árboles y cortar plantas.",
+        "La Catedral ahora tiene techo: una bóveda con cielo estrellado."
+      ],
+      "cambios": [
+        "Las vetas, rocas, árboles y arbustos se distinguen de lejos: tienen vetas, gemas, savia y flores del color de su nivel.",
+        "El mamut especial de la Frontera tiene su propio color, azul con colmillos brillantes.",
+        "Los FPS y la demora en ms están al lado del minimapa, más grandes y con color."
+      ],
+      "arreglos": [
+        "El Arquero, el Guerrero y el Mago ya no corren ni caminan inclinados hacia un costado.",
+        "La capa del Pionero queda centrada en la espalda.",
+        "La bota del Mago ya no atraviesa la toga al correr.",
+        "Los troncos de los árboles se veían al revés."
+      ]
+    },
+    {
       "commit": "723abc0",
       "titulo": "Vuelven las armaduras de siempre y se suman 24 nuevas",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
