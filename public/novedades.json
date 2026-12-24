@@ -1,6 +1,25 @@
 {
   "versiones": [
     {
+      "commit": "723abc0",
+      "titulo": "Vuelven las armaduras de siempre y se suman 24 nuevas",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "24 conjuntos de armadura nuevos, 6 por clase: León para el Guerrero, Fortaleza para el Tanque, Vidente para el Mago y Montaraz para el Arquero.",
+        "Los conjuntos nuevos caen de los monstruos y también se fabrican con su plano. Hay ofensivos, resistentes y equilibrados.",
+        "Arrastrando con el clic izquierdo la cámara gira alrededor del personaje. Con la rueda te acercás hasta verle la cara."
+      ],
+      "cambios": [
+        "Los conjuntos anteriores recuperan su aspecto original.",
+        "La ventana de habilidades (K) es más chica, con las ramas en pestañas."
+      ],
+      "arreglos": [
+        "Los portones de fortines y bastiones abren contra la pared, sin la viga en el medio, y ya no se mueven solos.",
+        "Las ciudades y murallas se ven enteras desde lejos.",
+        "La ventana de habilidades ya no se ensancha al cambiar de rama."
+      ]
+    },
+    {
       "commit": "a36ee1d",
       "titulo": "Ropa nueva para las cuatro clases y una interfaz renovada",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador. Para ver el botón de Discord en el lanzador, volvé a descargarlo una vez desde la página.",
