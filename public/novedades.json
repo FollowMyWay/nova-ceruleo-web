@@ -1,6 +1,27 @@
 {
   "versiones": [
     {
+      "commit": "2b7ac91",
+      "titulo": "Carpintería, duelos amistosos y una Frontera de verdad",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Carpintería: oficio nuevo con su NPC en las dos capitales. Hace tablones, báculos y arcos. Los herreros arrancan con el mismo nivel.",
+        "Duelos amistosos: seleccioná a alguien de tu reino y tocá el botón ⚔. Nadie muere.",
+        "Élites en la Frontera: cada 15 criaturas derrotadas de una especie aparece una más grande y dorada, con mejores premios.",
+        "El Mamut Mítico embiste y hace temblar la tierra. Ya no pide un mínimo de jugadores, pero conviene ir en grupo.",
+        "Tu cría de mamut crece en cuatro etapas. En cada una elegís un cuidado que le queda para siempre.",
+        "Con 180 pieles de mamut, la Tienda de Mascotas te da una cría."
+      ],
+      "cambios": [
+        "Las criaturas de la Frontera son bastante más fuertes y dan mejores premios.",
+        "Los mamuts pastan lejos de castillos y construcciones.",
+        "Ves a los jugadores cercanos recolectando con su herramienta."
+      ],
+      "arreglos": [
+        "Si el juego falla, el error nos llega solo y sin datos personales, para corregirlo antes."
+      ]
+    },
+    {
       "commit": "71f0004",
       "titulo": "Recolectar ahora se ve y se escucha",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
