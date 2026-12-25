@@ -1,6 +1,26 @@
 {
   "versiones": [
     {
+      "commit": "968e37b",
+      "titulo": "Las dos capitales nuevas y gráficos a tu medida",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Puerto Aurora y Valdeceniza se rehicieron: más compactas, con el mismo plano y los colores de cada reino. Aurora es cerúleo, platino y oro; Umbría es rojo, negro y dorado.",
+        "A la catedral de cada capital ahora se puede entrar.",
+        "Cada oficio tiene su casa con cartel, y su NPC te atiende en la puerta.",
+        "El baúl es un cofre en la plaza: te acercás y guardás tus cosas.",
+        "En Esc → Gráficos elegís por separado resolución, sombras, pasto, distancia, suavizado, lluvia y nieve, y luz de antorchas."
+      ],
+      "cambios": [
+        "Las puertas de las capitales son mucho más anchas.",
+        "Los guardias, los NPC y el establo de monturas cambiaron de lugar.",
+        "Si tu personaje quedó donde ahora hay una pared, aparece en la plaza de su reino."
+      ],
+      "arreglos": [
+        "Algunos tenderos ya no aparecen sin ropa."
+      ]
+    },
+    {
       "commit": "5bb1ee0",
       "titulo": "Habilidades con combos, bonos por pieza y suelo nuevo en todo el mapa",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
