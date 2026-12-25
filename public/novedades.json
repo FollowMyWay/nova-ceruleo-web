@@ -1,6 +1,28 @@
 {
   "versiones": [
     {
+      "commit": "5bb1ee0",
+      "titulo": "Habilidades con combos, bonos por pieza y suelo nuevo en todo el mapa",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Cada rama tiene un combo de 3 habilidades: abrir, controlar y rematar. Lo ves en la ventana de Habilidades (K).",
+        "Cada pieza de armadura trae de 2 a 6 bonos según su rareza y una calidad contra Cortante, Punzante, Aplastante, Fuego, Hielo y Nigromancia.",
+        "La ficha de los objetos es más clara: armadura en porcentaje, cada bono con su máximo y lo que da el conjunto entero.",
+        "Las armaduras del Tanque y la ropa del Arquero y del Mago tienen acabado nuevo.",
+        "El suelo, los caminos, la roca, la arena, la nieve y la lava se ven mejor en los 11 terrenos."
+      ],
+      "cambios": [
+        "49 habilidades pasan a ser pasivas: menos botones y más efectos que funcionan solos. Tus puntos no se pierden; si una habilidad quedó bloqueada, los tenés libres para gastarlos de nuevo.",
+        "Llevar el conjunto entero da 2 bonos fijos según su estilo. Reemplazan a los de 3 y 5 piezas.",
+        "La ropa que ya tenías se completa sola con los bonos que le tocan.",
+        "Fabricar con nivel 30 del oficio da mejores bonos."
+      ],
+      "arreglos": [
+        "Las botas del Tanque y del Arquero ya no dejan ver los dedos.",
+        "Si una habilidad de área espera su turno, sale en el lugar que elegiste."
+      ]
+    },
+    {
       "commit": "b3588f4",
       "titulo": "Armaduras del Guerrero renovadas, comercio entre jugadores y rarezas nuevas",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",

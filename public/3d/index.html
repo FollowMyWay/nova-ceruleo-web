@@ -3,7 +3,7 @@
 	<head>
 <script>
 /* une los trozos de los archivos grandes (límite de 25 MiB por archivo de Cloudflare Pages) y cuenta lo bajado */
-(function(){var P={"index.pck":50,"index.wasm":2},T={"index.pck":1037983212,"index.wasm":39509339},of=window.fetch.bind(window);
+(function(){var P={"index.pck":51,"index.wasm":2},T={"index.pck":1054191592,"index.wasm":39509339},of=window.fetch.bind(window);
 var C=window.__ncCarga={total:0,bajado:0};for(var k in T)C.total+=T[k];
 function leer(r){if(!r.ok)throw new Error("HTTP "+r.status);if(!r.body||!r.body.getReader)return r.arrayBuffer().then(function(b){C.bajado+=b.byteLength;return b});
 var rd=r.body.getReader(),ch=[];return(function sig(){return rd.read().then(function(x){if(x.done)return new Blob(ch);ch.push(x.value);C.bajado+=x.value.byteLength;return sig()})})()}
@@ -147,7 +147,7 @@ requestAnimationFrame(paso)})();
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":1037983212,"index.wasm":39509339},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":1054191592,"index.wasm":39509339},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 (function(){var h=location.hash,m=h.match(/mp=([^&]+)/),b=h.match(/bot=([^&]+)/);if(m)GODOT_CONFIG.args.push('--server='+decodeURIComponent(m[1]));if(b)GODOT_CONFIG.args.push('--bot='+b[1]);var oldLocate=GODOT_CONFIG.locateFile;GODOT_CONFIG.locateFile=function(p,pfx){if(p==='godot.audio.position.worklet.js')return(pfx||'')+'godot.audio.position.worklet.js';if(p==='godot.audio.worklet.js')return(pfx||'')+'godot.audio.worklet.js';return oldLocate?oldLocate(p,pfx):(pfx||'')+p;};['click','keydown','touchstart','pointerdown'].forEach(function(e){window.addEventListener(e,function(){try{if(window.GodotAudio&&window.GodotAudio.ctx&&window.GodotAudio.ctx.state==='suspended'){window.GodotAudio.ctx.resume();}}catch(err){}},{passive:true});});})();
 const engine = new Engine(GODOT_CONFIG);
