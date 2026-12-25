@@ -1,6 +1,26 @@
 {
   "versiones": [
     {
+      "commit": "b3588f4",
+      "titulo": "Armaduras del Guerrero renovadas, comercio entre jugadores y rarezas nuevas",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Las 11 armaduras Ébano del Guerrero y sus armas tienen grabados en relieve, oro y esmalte más vivos y mejores reflejos.",
+        "Comercio directo: seleccioná a un jugador y tocá el botón ⇄. Los dos ven el valor de cada lado y confirman dos veces.",
+        "Rarezas nuevas: Especial, Mágico, Épico, Legendario y Mítico. En el Herrero podés ascender una pieza Épica a Legendaria y después a Mítica.",
+        "Cada báculo del Mago tiene una esencia (Fuego, Hielo, Sombra o Vida) que decide qué rama se fortalece. El Alquimista la cambia."
+      ],
+      "cambios": [
+        "Los atributos ahora sirven distinto en cada clase: Fuerza para Guerrero y Tanque, Destreza para Arquero, Inteligencia para Mago. La Constitución rinde más en el Tanque.",
+        "Las pociones ya no se compran: se fabrican con plantas y un frasco.",
+        "Las piezas Épicas que sueltan los enemigos son más flojas y no se mejoran. Las buenas se fabrican.",
+        "La joyería pasa a ser un complemento: da menos que la armadura en las cuatro clases."
+      ],
+      "arreglos": [
+        "Las hombreras del Guerrero y del Tanque salen del hombro y siguen la forma de la armadura."
+      ]
+    },
+    {
       "commit": "2b7ac91",
       "titulo": "Carpintería, duelos amistosos y una Frontera de verdad",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
