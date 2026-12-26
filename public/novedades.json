@@ -1,6 +1,18 @@
 {
   "versiones": [
     {
+      "commit": "c12286b",
+      "titulo": "Guerrero: nueva postura de ataque",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "El Guerrero se planta en guardia en modo ataque (tecla B): piernas abiertas, cuerpo bajo y arma lista. Con espada, espadas gemelas, martillo, maza y hacha."
+      ],
+      "cambios": [],
+      "arreglos": [
+        "La mano izquierda ya agarra bien la segunda espada gemela."
+      ]
+    },
+    {
       "commit": "352007c",
       "titulo": "Arreglo urgente: cierre al golpear criaturas",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
