@@ -1,6 +1,20 @@
 {
   "versiones": [
     {
+      "commit": "4e55bcc",
+      "titulo": "El Castillo del Emperador, renovado por fuera y por dentro",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Castillo del Emperador: murallas de piedra marfil, torres con techos de cobre, puertas nuevas y un palacio con vitrales y el cristal cerúleo en lo alto.",
+        "Patio con jardines, plaza con mosaico, arena de entrenamiento, antorchas y estandartes en los muros.",
+        "Salón del trono de mármol, con columnas, braseros y un trono nuevo."
+      ],
+      "cambios": [
+        "La alfombra y el trono llevan el color del reino que tiene el castillo."
+      ],
+      "arreglos": []
+    },
+    {
       "commit": "56b3669",
       "titulo": "Castillo del Emperador, estandartes de los reinos y criaturas renovadas",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
