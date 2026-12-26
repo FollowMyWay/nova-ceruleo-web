@@ -1,6 +1,28 @@
 {
   "versiones": [
     {
+      "commit": "bc17a47",
+      "titulo": "Combate más claro, modo descanso y primeros pasos",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Modo descanso (tecla X): te sentás y recuperás vida y maná de a poco, fuera de combate.",
+        "Modo ataque y modo normal (tecla B).",
+        "Espadas gemelas: ahora van una en cada mano. La espada del Guerrero se usa a dos manos.",
+        "Primeros pasos: diez misiones cortas hasta el nivel 10 que se toman y se pagan solas."
+      ],
+      "cambios": [
+        "51 habilidades duran más tiempo.",
+        "Las habilidades de área golpean a todo lo que se ve adentro: lo decide el servidor.",
+        "En los duelos, la Garra de la Tierra y la Jabalina de Captura arrastran al rival, y el Puntapié y la Finta aturden el tiempo que dice su ficha.",
+        "El cartel del duelo es más chico y va arriba, sin tapar la pelea."
+      ],
+      "arreglos": [
+        "El clic elige al enemigo y no a tu personaje.",
+        "El Guerrero ya no levita al cargar o saltar; en las mazmorras, las cargas y los saltos ahora avanzan de verdad.",
+        "Los efectos de las habilidades siguen el relieve del suelo y no dan tirones."
+      ]
+    },
+    {
       "commit": "8425b32",
       "titulo": "Criaturas nuevas y guía de misiones",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
