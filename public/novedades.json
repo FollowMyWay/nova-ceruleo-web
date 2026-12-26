@@ -1,6 +1,32 @@
 {
   "versiones": [
     {
+      "commit": "56b3669",
+      "titulo": "Castillo del Emperador, estandartes de los reinos y criaturas renovadas",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Castillo del Emperador: la bandera está en el salón del trono. Para tomarla hay que vencer al general y a su guardia.",
+        "El reino que tiene el castillo usa su cofre, su tienda de Insignias de Guerra y su herrera de engarce.",
+        "Estandartes con el escudo de cada reino: el águila de Aurora y el oso de Umbría. En castillos y fortines cambian con el dueño.",
+        "Trasgos, esqueletos, momias, caballeros y jefes tienen cuerpo, ropa y armas propias. Lobos y otras bestias se mueven distinto.",
+        "El equipo se gasta con el uso y se repara en el Herrero, el Sastre o el Carpintero.",
+        "Subastas en el Mercado, 20 joyas nuevas y guía hacia el lugar de cada misión.",
+        "Pasto alto (se ajusta o se apaga en Esc, Gráficos), polen, hojas y ceniza según la zona, y humo en las ciudades."
+      ],
+      "cambios": [
+        "Hay criaturas para principiantes cerca de las dos capitales.",
+        "Puntapié y Finta del Tanque aturden de 2 a 4 segundos según su nivel.",
+        "La niebla ya no tapa la vista, ni siquiera con lluvia o de noche."
+      ],
+      "arreglos": [
+        "Los portones de los castillos ya no se mueven de su lugar.",
+        "Pegado a la muralla, los arqueros de arriba ya no te alcanzan.",
+        "Las escaleras de la muralla del Castillo del Emperador ya no terminan contra una torre.",
+        "Se quitó la explosión que aparecía al entrar al juego.",
+        "Los primeros golpes después de entrar ya se ven a tiempo."
+      ]
+    },
+    {
       "commit": "c12286b",
       "titulo": "Guerrero: nueva postura de ataque",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
