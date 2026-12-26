@@ -1,6 +1,16 @@
 {
   "versiones": [
     {
+      "commit": "352007c",
+      "titulo": "Arreglo urgente: cierre al golpear criaturas",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [],
+      "arreglos": [
+        "El juego se cerraba al pegarle a lobos y a otras criaturas con pelaje. Ya está corregido."
+      ]
+    },
+    {
       "commit": "bc17a47",
       "titulo": "Combate más claro, modo descanso y primeros pasos",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
