@@ -1,6 +1,27 @@
 {
   "versiones": [
     {
+      "commit": "8425b32",
+      "titulo": "Criaturas nuevas y guía de misiones",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Los lobos se rehicieron de cero: cuerpo, cara y pelaje de verdad. También los de ceniza, escarcha y rúnicos.",
+        "Diecinueve criaturas más con aspecto nuevo: gólems de roca partida, yeti, trol, grifo, chacal, araña, escorpión, cangrejo, gárgola, autómata y otras.",
+        "Las bestias de la Frontera y los mamuts tienen pelaje, piel y movimientos nuevos: caminan apoyando las patas y cada una ataca a su manera.",
+        "Primeros pasos: diez misiones cortas que te enseñan el juego hasta el nivel 10. Se toman y se pagan solas.",
+        "Guía de misiones: una flecha en el piso y una marca en el minimapa te llevan al objetivo. Se apaga en Misiones (J) → Guía."
+      ],
+      "cambios": [
+        "La hoz ya no viene en la mochila: te la da la primera misión.",
+        "El vendedor del Mercado pasó al frente del puesto.",
+        "En calidad Baja, el pelaje de las criaturas se simplifica para que el juego ande más liviano."
+      ],
+      "arreglos": [
+        "Los mamuts ahora embisten al atacar y caen al morir.",
+        "Las bestias de la Frontera ya no patinan al caminar."
+      ]
+    },
+    {
       "commit": "968e37b",
       "titulo": "Las dos capitales nuevas y gráficos a tu medida",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
