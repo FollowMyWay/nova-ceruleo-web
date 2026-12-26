@@ -1,6 +1,19 @@
 {
   "versiones": [
     {
+      "commit": "0d9bd62",
+      "titulo": "Las habilidades ya no traban el juego",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [
+        "La pantalla de carga tarda un poco más, sobre todo la primera vez: deja preparados los efectos de todas las habilidades."
+      ],
+      "arreglos": [
+        "El juego se congelaba un instante la primera vez que aparecía cada habilidad, propia o de otro jugador.",
+        "Las zonas mágicas de otros jugadores, muchas encimadas, ya no hacen caer los FPS."
+      ]
+    },
+    {
       "commit": "4e55bcc",
       "titulo": "El Castillo del Emperador, renovado por fuera y por dentro",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
