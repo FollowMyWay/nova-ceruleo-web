@@ -1,6 +1,18 @@
 {
   "versiones": [
     {
+      "commit": "4485274",
+      "titulo": "Inventario más cómodo",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [
+        "La ficha de cada objeto se abre al costado de la mochila, que ya no cambia de tamaño. Otro clic en el mismo objeto la cierra."
+      ],
+      "arreglos": [
+        "Armas del Pionero: el escudo del Tanque se veía dado vuelta."
+      ]
+    },
+    {
       "commit": "0d9bd62",
       "titulo": "Las habilidades ya no traban el juego",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
