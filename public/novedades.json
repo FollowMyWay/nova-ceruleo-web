@@ -1,6 +1,20 @@
 {
   "versiones": [
     {
+      "commit": "f069348",
+      "titulo": "Más FPS y nombres sólo al hacer clic",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Límite de FPS en Esc → Gráficos: el juego ya no se queda en 60, puede llegar a 144 o más. Si ves cortes al girar la cámara, elegí «Igual al monitor»."
+      ],
+      "cambios": [
+        "Los monstruos y los guardias muestran su nombre sólo cuando les hacés clic, con el nivel en un círculo.",
+        "El Cofre del Reino ya no lleva cartel.",
+        "El suelo se ve igual y le pide mucho menos a la placa de video. En calidad Baja, todavía menos."
+      ],
+      "arreglos": []
+    },
+    {
       "commit": "bd37a95",
       "titulo": "El Tanque en guardia",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
