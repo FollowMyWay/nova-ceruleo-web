@@ -1,6 +1,16 @@
 {
   "versiones": [
     {
+      "commit": "f33171a",
+      "titulo": "Ajustes visuales",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [
+        "Ajustes en el movimiento de la ropa."
+      ],
+      "arreglos": []
+    },
+    {
       "commit": "b122e58",
       "titulo": "Adiós a las trabas y lanzador nuevo",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
