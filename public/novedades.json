@@ -1,6 +1,20 @@
 {
   "versiones": [
     {
+      "commit": "bd37a95",
+      "titulo": "El Tanque en guardia",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Tanque: en modo ataque se planta detrás del escudo, que cubre el frente, y mantiene la guardia al caminar y correr."
+      ],
+      "cambios": [],
+      "arreglos": [
+        "Armadura Fortaleza: la tela de adelante ya no se estira al abrir las piernas.",
+        "Capas: caen natural después de una habilidad y la armadura no las atraviesa.",
+        "Enanos: el escudo del Tanque ya no queda inclinado."
+      ]
+    },
+    {
       "commit": "4485274",
       "titulo": "Inventario más cómodo",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
