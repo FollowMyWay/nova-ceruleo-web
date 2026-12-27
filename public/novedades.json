@@ -1,6 +1,23 @@
 {
   "versiones": [
     {
+      "commit": "e7ebcef",
+      "titulo": "El Guerrero pelea distinto",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Movimientos nuevos para el Guerrero: guardia, caminata, carrera, golpes y habilidades. Valen para hombre, mujer, enano y enana, con todas las armaduras.",
+        "Cambian la espada, el mandoble, el hacha, la maza, el martillo y las espadas gemelas. La lanza queda como estaba.",
+        "Con las espadas gemelas ahora pegan las dos espadas en cada golpe."
+      ],
+      "cambios": [
+        "Si estás quieto, el Guerrero golpea con todo el cuerpo y da un paso al frente. En movimiento golpea con el torso, para que puedas seguir avanzando."
+      ],
+      "arreglos": [
+        "Los enanos con espadas gemelas repetían siempre el mismo golpe.",
+        "Las armas del Guerrero atravesaban su cuerpo en varios golpes."
+      ]
+    },
+    {
       "commit": "bf5940e",
       "titulo": "Ajustes visuales",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
