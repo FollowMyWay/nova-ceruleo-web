@@ -1,6 +1,24 @@
 {
   "versiones": [
     {
+      "commit": "b122e58",
+      "titulo": "Adiós a las trabas y lanzador nuevo",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Lanzador nuevo con forma de escudo. El que ya tenés sigue andando; para ver el nuevo hay que descargarlo otra vez desde la página.",
+        "Los demás jugadores ven cuando estás en modo ataque.",
+        "En las mazmorras ya se pueden usar Paso Evasivo, Traslación, Cortina de Humo, Eco Arcano y Muro de Glaciar."
+      ],
+      "cambios": [
+        "El juego pesa menos: 885 MB en vez de 1073 MB.",
+        "La pantalla de carga prepara el mundo entero antes de entrar. La primera vez tarda un poco más."
+      ],
+      "arreglos": [
+        "El juego se trababa al llegar por primera vez a una ciudad, un fuerte o cerca de una criatura nueva.",
+        "El cuerpo del mamut quedaba a medio hundir."
+      ]
+    },
+    {
       "commit": "5011b3c",
       "titulo": "El Guerrero mantiene la guardia en movimiento",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
