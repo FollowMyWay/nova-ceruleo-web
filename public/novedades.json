@@ -1,6 +1,18 @@
 {
   "versiones": [
     {
+      "commit": "5011b3c",
+      "titulo": "El Guerrero mantiene la guardia en movimiento",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "En modo ataque, el Guerrero mantiene su postura de combate también al caminar, correr, ir de costado, retroceder y frenar. Vale para espada, espadas gemelas, martillo, maza y hacha."
+      ],
+      "cambios": [
+        "La maza se lleva más natural: baja, en diagonal hacia el rival y con las manos más juntas."
+      ],
+      "arreglos": []
+    },
+    {
       "commit": "38fcafb",
       "titulo": "Armaduras del Tanque retocadas",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
