@@ -1,6 +1,16 @@
 {
   "versiones": [
     {
+      "commit": "bf5940e",
+      "titulo": "Ajustes visuales",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [
+        "Ajustes en la apariencia de la ropa y las armas."
+      ],
+      "arreglos": []
+    },
+    {
       "commit": "f33171a",
       "titulo": "Ajustes visuales",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
