@@ -1,6 +1,18 @@
 {
   "versiones": [
     {
+      "commit": "38fcafb",
+      "titulo": "Armaduras del Tanque retocadas",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [
+        "El escudo del Tanque se adapta al cuerpo: a la humana, al enano y a la enana ya no les tapa los ojos en guardia."
+      ],
+      "arreglos": [
+        "Torre, Heráldico, Guerra y Legendario, con todos sus colores: los paños de adelante y de atrás ya no se estiran, y las láminas de la cadera no los cruzan."
+      ]
+    },
+    {
       "commit": "f069348",
       "titulo": "Más FPS y nombres sólo al hacer clic",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
