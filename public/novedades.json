@@ -1,6 +1,18 @@
 {
   "versiones": [
     {
+      "commit": "4c838ff",
+      "titulo": "Tu lista de personajes, renovada",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Cada clase tiene su emblema en la pantalla de selección: Guerrero, Tanque, Arquero y Mago."
+      ],
+      "cambios": [
+        "La lista de personajes tiene placas nuevas de acero y bronce grabado. La piedra de cada una muestra el reino: ámbar para Aurora y violeta para Umbría."
+      ],
+      "arreglos": []
+    },
+    {
       "commit": "3da76cf",
       "titulo": "Mujeres nuevas y selección de personajes",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
