@@ -1,6 +1,23 @@
 {
   "versiones": [
     {
+      "commit": "976f938",
+      "titulo": "Un mundo más vivo",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Ruinas, santuarios, templos y murallas antiguas repartidos por los dos reinos y la Frontera.",
+        "Bosques y arbustos alrededor de Puerto Aurora y de Valdeceniza, y en los campos de cerezos.",
+        "Más criaturas en las zonas que estaban vacías."
+      ],
+      "cambios": [
+        "Los Atributos ahora son una pestaña del inventario (V). La tecla C ya no se usa.",
+        "El clic ya no elige criaturas ni rivales a más de 35 metros."
+      ],
+      "arreglos": [
+        "El inventario ya no tapa la barra de habilidades al cambiar de pestaña."
+      ]
+    },
+    {
       "commit": "60fac34",
       "titulo": "Skins: arreglos",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
