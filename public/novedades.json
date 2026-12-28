@@ -1,6 +1,17 @@
 {
   "versiones": [
     {
+      "commit": "60fac34",
+      "titulo": "Skins: arreglos",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [],
+      "arreglos": [
+        "En el Sastre, la lista de skins del Tanque se cortaba.",
+        "La pestaña Skins mostraba al Tanque aspectos que no se consiguen con misiones."
+      ]
+    },
+    {
       "commit": "e7ebcef",
       "titulo": "El Guerrero pelea distinto",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
