@@ -1,6 +1,24 @@
 {
   "versiones": [
     {
+      "commit": "3da76cf",
+      "titulo": "Mujeres nuevas y selección de personajes",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Las mujeres de todas las clases tienen cuerpo, cara, peinados y ropa nuevos. La enana puede ir con o sin barba.",
+        "La pantalla de selección es nueva: tu personaje espera en el salón de su reino, con su ropa, su arma y su skin."
+      ],
+      "cambios": [
+        "De noche y al amanecer se ve mucho mejor, también con lluvia.",
+        "El tablero del asedio va arriba de la pantalla y ya no tapa la pelea.",
+        "El seguimiento de misiones, el cartel de la guerra y el del asedio se arrastran a donde quieras. El de la guerra se puede ocultar."
+      ],
+      "arreglos": [
+        "La cámara ya no se pega al personaje arriba de las murallas.",
+        "El seguimiento de misiones y el cartel de la guerra se encimaban."
+      ]
+    },
+    {
       "commit": "976f938",
       "titulo": "Un mundo más vivo",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
