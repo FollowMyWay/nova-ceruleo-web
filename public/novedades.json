@@ -1,6 +1,16 @@
 {
   "versiones": [
     {
+      "commit": "8cd3a21",
+      "titulo": "Batallas más fluidas",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [
+        "Las guerras con mucha gente rinden mejor: en nuestra prueba de 40 contra 40 pasó de 21 a 33 cuadros por segundo. Seguimos trabajando para subirlo más."
+      ],
+      "arreglos": []
+    },
+    {
       "commit": "4c838ff",
       "titulo": "Tu lista de personajes, renovada",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
