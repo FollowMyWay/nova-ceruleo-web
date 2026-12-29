@@ -1,6 +1,20 @@
 {
   "versiones": [
     {
+      "commit": "b66c37b",
+      "titulo": "Guerras mucho más fluidas",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [],
+      "cambios": [
+        "Las guerras con mucha gente rinden bastante mejor: en nuestra prueba de 40 contra 40, en calidad Media, pasó de 32 a 44 cuadros por segundo.",
+        "La calidad Baja ahora alivia de verdad: es la más rápida en las batallas grandes.",
+        "El humo, las brasas y las cascadas que están lejos ya no gastan rendimiento."
+      ],
+      "arreglos": [
+        "El panel de guerra ya no provoca un pequeño tirón cada segundo."
+      ]
+    },
+    {
       "commit": "8cd3a21",
       "titulo": "Batallas más fluidas",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
