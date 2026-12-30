@@ -1,6 +1,20 @@
 {
   "versiones": [
     {
+      "commit": "c187dc7",
+      "titulo": "Orillas naturales y pisadas en el agua",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Al caminar o correr por los ríos se ven las ondas y las gotas de cada paso, con su propio sonido."
+      ],
+      "cambios": [
+        "Las orillas junto a los cuatro puentes de la Frontera ahora son barrancas naturales de tierra y piedra."
+      ],
+      "arreglos": [
+        "Ya no hay plantas adentro de los ríos."
+      ]
+    },
+    {
       "commit": "c5ec21b",
       "titulo": "Un mundo nuevo para explorar",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
