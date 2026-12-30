@@ -1,6 +1,26 @@
 {
   "versiones": [
     {
+      "commit": "c5ec21b",
+      "titulo": "Un mundo nuevo para explorar",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "El mapa cambió de forma: costas con cabos y bahías, ríos que serpentean y tierras nuevas al sur.",
+        "Ocho montañas para subir a pie, desde el volcán Monte Brasa hasta el nevado Pico Umbrío. En cada cima hay un mirador desde donde se ve el mundo a lo lejos.",
+        "Puentes nuevos en todo el mundo: de piedra tallada y de madera en los arroyos de Aurora, y cuatro grandes puentes con portal en la Frontera.",
+        "Las habilidades activas de las cuatro clases tienen efecto y sonido propios.",
+        "Al pasar el mouse por una habilidad se ve su ficha: qué hace, si es en área y sus datos."
+      ],
+      "cambios": [
+        "El agua de los arroyos se ve más natural.",
+        "Las invocaciones del Nigromante salen de la tierra y se distinguen de los monstruos."
+      ],
+      "arreglos": [
+        "Las barandas de los puentes ya no se atraviesan y en su camino no hay nada que trabe.",
+        "El escudo del Tanque ya no queda dado vuelta en sus habilidades."
+      ]
+    },
+    {
       "commit": "b66c37b",
       "titulo": "Guerras mucho más fluidas",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
