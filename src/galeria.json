@@ -9,6 +9,11 @@
     "alt": "Puerto Aurora vista desde el aire."
    },
    {
+    "img": "/img/mundo/mirador.webp",
+    "titulo": "La vista desde el Lomo de Guerra",
+    "alt": "Cuatro héroes en un mirador con obelisco, frente a la Frontera."
+   },
+   {
     "img": "/img/mundo/puerta-aurora.webp",
     "titulo": "Las murallas de Puerto Aurora",
     "alt": "Las murallas y la puerta este de Puerto Aurora."
@@ -55,6 +60,21 @@
     "alt": "El castillo central de la Frontera."
    },
    {
+    "img": "/img/mundo/puente-alba.webp",
+    "titulo": "El puente del Fortín Sur del Alba",
+    "alt": "Un puente de piedra clara con portal, entre barrancas."
+   },
+   {
+    "img": "/img/mundo/monte-brasa.webp",
+    "titulo": "Monte Brasa",
+    "alt": "El volcán de la Frontera sobre un campo de lava."
+   },
+   {
+    "img": "/img/mundo/jefe-de-mundo.webp",
+    "titulo": "Azharion, jefe de mundo",
+    "alt": "Cuatro héroes pelean contra un gigante de armadura negra."
+   },
+   {
     "img": "/img/mundo/bastion.webp",
     "titulo": "Bastión Escarcha",
     "alt": "La fortaleza del norte."
@@ -81,7 +101,7 @@
    },
    {
     "img": "/img/mundo/asedio.webp",
-    "titulo": "Asedio al atardecer",
+    "titulo": "Batalla frente al castillo",
     "alt": "Umbría ataca a la guarnición de Aurora."
    }
   ]
@@ -91,9 +111,14 @@
   "titulo": "Personajes",
   "items": [
    {
+    "img": "/img/mundo/cabeza-clases.webp",
+    "titulo": "Las cuatro clases",
+    "alt": "Tanque, Guerrero, Maga y Arquera frente al Castillo del Emperador."
+   },
+   {
     "img": "/img/mundo/skins.webp",
-    "titulo": "Las cuatro skins",
-    "alt": "Lobo Gris, Égida del Faro, Vestiduras del Astrolabio y Halcón Nocturno."
+    "titulo": "Skins: Cruzado, Soberano, Fénix y Pionero",
+    "alt": "Cuatro héroes con skins frente al Castillo del Emperador."
    },
    {
     "img": "/img/mundo/meteoros.webp",
@@ -102,37 +127,37 @@
    },
    {
     "img": "/img/mundo/torbellino.webp",
-    "titulo": "Guerrero · Torbellino",
+    "titulo": "Guerrero · Tormenta de Filos",
     "alt": "Un guerrero gira entre esqueletos en la Llanura de los Cerezos."
    },
    {
     "img": "/img/clases/guerrero-accion.webp",
-    "titulo": "Guerrero · Tajo Nova",
-    "alt": "El Guerrero levanta la espada para un golpe.",
+    "titulo": "Guerrero · Hachazo Profundo",
+    "alt": "El Guerrero se lanza hacia adelante con la espada a dos manos.",
     "figura": true,
     "w": 600,
     "h": 900
    },
    {
     "img": "/img/clases/tanque-accion.webp",
-    "titulo": "Tanque · Muro Nova",
-    "alt": "El Tanque se cubre con el escudo.",
+    "titulo": "Tanque · Guardia Avanzada",
+    "alt": "El Tanque se planta detrás del escudo de torre.",
     "figura": true,
     "w": 600,
     "h": 900
    },
    {
     "img": "/img/clases/mago-accion.webp",
-    "titulo": "Mago · Pulso Umbral",
-    "alt": "El Mago lanza un hechizo con su bastón.",
+    "titulo": "Maga · Toque Vital",
+    "alt": "La Maga abre los brazos con el bastón y el libro.",
     "figura": true,
     "w": 600,
     "h": 900
    },
    {
     "img": "/img/clases/arquero-accion.webp",
-    "titulo": "Arquero · Disparo Certero",
-    "alt": "El Arquero tensa el arco.",
+    "titulo": "Arquera · Disparo Preciso",
+    "alt": "La Arquera tensa el arco largo.",
     "figura": true,
     "w": 600,
     "h": 900
@@ -198,22 +223,22 @@
    {
     "img": "/img/mundo/montura-tharnok.webp",
     "titulo": "Tharnok, bestia de carga",
-    "alt": "Un guerrero montado en un Tharnok, una bestia acorazada con cuernos, en el camino de los Llanos."
+    "alt": "Un guerrero montado en un Tharnok, una bestia acorazada con cuernos, junto a un bosque de otoño."
    },
    {
     "img": "/img/mundo/montura-aelyra.webp",
     "titulo": "Aelyra, raptor de cresta",
-    "alt": "Una arquera montada en una Aelyra, un raptor azul, en la playa de la laguna."
+    "alt": "Una arquera montada en una Aelyra, un raptor azul, en un mirador de montaña."
    },
    {
     "img": "/img/mundo/montura-vorgrath.webp",
     "titulo": "Vorgrath, bestia de guerra",
-    "alt": "Un tanque montado en un Vorgrath sobre el puente de piedra del Fortín Norte del Alba, al atardecer."
+    "alt": "Un tanque montado en un Vorgrath frente al portal de un puente de Aurora."
    },
    {
     "img": "/img/mundo/montura-haldrum.webp",
     "titulo": "Haldrum, mamut de carga",
-    "alt": "Un mago montado en un Haldrum, un mamut lanudo, en la nieve del Espolón de Escarcha."
+    "alt": "Una maga montada en un Haldrum, un mamut lanudo, entre las casas de un pueblo nevado."
    }
   ]
  },
@@ -284,6 +309,78 @@
     "figura": true,
     "w": 400,
     "h": 400
+   },
+   {
+    "img": "/img/bestias/frguive.webp",
+    "titulo": "Guiverno Umbrío",
+    "alt": "Guiverno violeta con las alas abiertas.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/frmanti.webp",
+    "titulo": "Mantícora",
+    "alt": "Mantícora de pelaje rojo y alas de murciélago.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/frhidra.webp",
+    "titulo": "Hidra de los Vados",
+    "alt": "Hidra verde de varias cabezas.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/frminot.webp",
+    "titulo": "Minotauro Carnicero",
+    "alt": "Minotauro con hombreras de púas.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/frbehem.webp",
+    "titulo": "Behemot de Magma",
+    "alt": "Behemot de roca con vetas de magma.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/grif.webp",
+    "titulo": "Grifo de las Cumbres",
+    "alt": "Grifo de plumaje blanco.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/ejea.webp",
+    "titulo": "Valdrakor, el Sol Apagado",
+    "alt": "Jefe de mundo con armadura negra y brasas.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/ejeb.webp",
+    "titulo": "Morvanna, la Luna Rota",
+    "alt": "Jefa de mundo con túnica celeste y báculo de luna.",
+    "figura": true,
+    "w": 400,
+    "h": 400
+   },
+   {
+    "img": "/img/bestias/ejef.webp",
+    "titulo": "Azharion, Heraldo del Eclipse",
+    "alt": "Jefe de mundo con un eclipse violeta a la espalda.",
+    "figura": true,
+    "w": 400,
+    "h": 400
    }
   ]
  },
@@ -293,32 +390,160 @@
   "items": [
    {
     "img": "/img/clases/guerrero.webp",
-    "titulo": "Guerrero · conjunto Ébano",
-    "alt": "Guerrero · conjunto Ébano.",
+    "titulo": "Guerrero · León Escarlata",
+    "alt": "Guerrero · León Escarlata.",
     "figura": true,
     "w": 600,
     "h": 900
    },
    {
     "img": "/img/clases/tanque.webp",
-    "titulo": "Tanque · conjunto Legendario",
-    "alt": "Tanque · conjunto Legendario.",
+    "titulo": "Tanque · Fortaleza Azul",
+    "alt": "Tanque · Fortaleza Azul.",
     "figura": true,
     "w": 600,
     "h": 900
    },
    {
     "img": "/img/clases/mago.webp",
-    "titulo": "Maga · conjunto Astral",
-    "alt": "Maga · conjunto Astral.",
+    "titulo": "Maga · Vidente Cerúleo",
+    "alt": "Maga · Vidente Cerúleo.",
     "figura": true,
     "w": 600,
     "h": 900
    },
    {
     "img": "/img/clases/arquero.webp",
-    "titulo": "Arquera · conjunto Real",
-    "alt": "Arquera · conjunto Real.",
+    "titulo": "Arquera · Montaraz del Bosque",
+    "alt": "Arquera · Montaraz del Bosque.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/leonazul.webp",
+    "titulo": "Guerrera · León Azur",
+    "alt": "Guerrera · León Azur.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/leondorado.webp",
+    "titulo": "Guerrero · León Dorado",
+    "alt": "Guerrero · León Dorado.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/leonnegro.webp",
+    "titulo": "Guerrero · León Negro",
+    "alt": "Guerrero · León Negro.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/fortreal.webp",
+    "titulo": "Tanque · Fortaleza Real",
+    "alt": "Tanque · Fortaleza Real.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/fortcarmesi.webp",
+    "titulo": "Tanque · Fortaleza Carmesí",
+    "alt": "Tanque · Fortaleza Carmesí.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/videnterojo.webp",
+    "titulo": "Mago · Vidente Carmesí",
+    "alt": "Mago · Vidente Carmesí.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/videnteastral.webp",
+    "titulo": "Maga · Vidente Astral",
+    "alt": "Maga · Vidente Astral.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/montarazreal.webp",
+    "titulo": "Arquero · Montaraz Real",
+    "alt": "Arquero · Montaraz Real.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/montarazcuervo.webp",
+    "titulo": "Arquera · Montaraz del Cuervo",
+    "alt": "Arquera · Montaraz del Cuervo.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/ebano.webp",
+    "titulo": "Guerrero · Ébano",
+    "alt": "Guerrero · Ébano.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/legendario.webp",
+    "titulo": "Tanque · Paladín Legendario",
+    "alt": "Tanque · Paladín Legendario.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/astral.webp",
+    "titulo": "Maga · Archimaga Astral",
+    "alt": "Maga · Archimaga Astral.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/soberano.webp",
+    "titulo": "Skin · Soberano Cerúleo",
+    "alt": "Skin · Soberano Cerúleo.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/pionero.webp",
+    "titulo": "Skin · Pionero del Alba",
+    "alt": "Skin · Pionero del Alba.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/cruzado.webp",
+    "titulo": "Skin · Cruzado de las Espinas",
+    "alt": "Skin · Cruzado de las Espinas.",
+    "figura": true,
+    "w": 600,
+    "h": 900
+   },
+   {
+    "img": "/img/conjuntos/fenix.webp",
+    "titulo": "Skin · Fénix",
+    "alt": "Skin · Fénix.",
     "figura": true,
     "w": 600,
     "h": 900

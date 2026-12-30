@@ -5,6 +5,7 @@
 // Marcas que se reemplazan: {{titulo}} {{desc}} {{ruta}} {{contenido}} {{imagen}} {{robots}} {{menu:<id>}} {{noticias:<n>}}
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const SRC = path.join(ROOT, 'src');
@@ -68,6 +69,8 @@ for (const f of paginas) {
   // imágenes del mundo: versión de 800 px para pantallas chicas y tarjetas (si existe)
   html = html.replace(/<img src="(\/img\/mundo\/[a-z0-9-]+)\.webp"(?![^>]*srcset)/g, (m, base) =>
     fs.existsSync(path.join(PUB, base + '-800.webp')) ? `${m} srcset="${base}-800.webp 800w, ${base}.webp 1600w" sizes="(max-width: 980px) 92vw, 40vw"` : m);
+  // cada imagen lleva la huella de su contenido: si cambia, el navegador baja la nueva (están guardadas 7 días)
+  html = html.replace(/\/img\/[\w/-]+\.(webp|jpg|svg)/g, (u) => { const p = path.join(PUB, u); return fs.existsSync(p) ? u + '?v=' + crypto.createHash('md5').update(fs.readFileSync(p)).digest('hex').slice(0, 6) : u; });
   const sin = html.match(/\{\{[^}]+\}\}/);
   if (sin) throw new Error(`${f}: marca sin reemplazar ${sin[0]}`);
   const destino = meta.archivo

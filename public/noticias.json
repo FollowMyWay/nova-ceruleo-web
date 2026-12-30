@@ -1,13 +1,94 @@
 {
   "noticias": [
-    {"fecha": "2026-12-21", "etiqueta": "Versión en desarrollo", "titulo": "Guardias de verdad, skins, oficios y puntería", "texto": "Las fortalezas tienen guarniciones con el uniforme de su reino, que dan la alarma y se ayudan. Llegan ocho oficios con casi 200 recetas, cuatro skins que se ganan con misiones y el Mamut de la Frontera, que se cría y se ensilla. Las habilidades muestran hacia dónde van y las ramas completas funcionan en las mazmorras."},
-    {"fecha": "2026-12-20", "etiqueta": "Versión en desarrollo", "titulo": "Gremios y mazmorras nuevas", "texto": "Los gremios suben hasta el nivel 10, con depósito, eventos, guerras declaradas e isla propia. Las mazmorras tienen tres dificultades y jefes con fases, y cada hora se abren mazmorras míticas en la Frontera. También hay chat por canales y se puede elegir y curar a los aliados."},
-    {"fecha": "2026-12-15", "etiqueta": "Versión en desarrollo", "titulo": "Monturas y un continente reorganizado", "texto": "Los establos de Puerto Aurora y Valdeceniza ofrecen tres monturas: el Tharnok, la Aelyra y el Vorgrath. Además, la Frontera quedó entre dos ríos: se entra por cuatro puentes que terminan en fortines con bandera, y detrás de cada uno hay un campamento para reaparecer."},
-    {"fecha": "2026-12-06", "etiqueta": "Sitio", "titulo": "Nuevo sitio oficial", "texto": "Renovamos la página de Nova Ceruleo: el mundo, las cuatro clases, las características del juego, una galería con imágenes del juego y esta sección de noticias para seguir el desarrollo."},
-    {"fecha": "2026-12-05", "etiqueta": "Versión en desarrollo", "titulo": "Héroes renovados y mazmorras Heroicas", "texto": "Armaduras nuevas y acero trabajado en los cuatro héroes, modo Heroico en la Cripta Nova y la Necrópolis Umbral, baúl en las posadas, esquiva y bloqueo. En pruebas: la elección de reino entre Aurora y Umbría y el combate entre reinos."},
-    {"fecha": "2026-12-05", "etiqueta": "Comunidad", "titulo": "La Alpha terminó", "texto": "Gracias a quienes la jugaron y nos ayudaron a probarla. La versión en desarrollo sigue en el navegador y con el lanzador para PC, con la misma cuenta."},
-    {"fecha": "2026-11-04", "etiqueta": "Versión en desarrollo", "titulo": "Personajes: nueva pantalla de selección", "texto": "Elegí tu personaje viéndolo en 3D, con su clase, nivel y servidor. Borrar un personaje ahora pide confirmación y se puede recuperar durante 7 días."},
-    {"fecha": "2026-11-04", "etiqueta": "Versión en desarrollo", "titulo": "Arreglos: equipo, objetivos y habilidades", "texto": "Arrastrá objetos a su ranura para equiparlos (o clic derecho / doble clic). El clic sobre un monstruo lo selecciona también en las mazmorras, y las habilidades te dicen si falta objetivo o está fuera de alcance."},
-    {"fecha": "2026-11-04", "etiqueta": "Versión en desarrollo", "titulo": "Interfaz y controles estilo MMO clásico", "texto": "Minimapa redondo, barras de acción, chat con pestañas, inventario y personaje con el héroe en 3D. Controles W/S, A/D de costado, Q/E girar, F carrera automática y Z caminar."}
+    {
+      "fecha": "2026-12-30",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Un mundo nuevo para explorar",
+      "texto": "El mapa cambió de forma: costas con cabos y bahías, ríos que serpentean y tierras nuevas al sur. Hay ocho montañas para subir a pie, con un mirador en cada cima, y puentes nuevos en todo el mundo. Al cruzar un río se ven las ondas y las gotas de cada paso. Además, cada habilidad activa de las cuatro clases tiene su propio efecto y su propio sonido."
+    },
+    {
+      "fecha": "2026-12-28",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Mujeres nuevas y selección de personajes",
+      "texto": "Las mujeres de todas las clases tienen cuerpo, cara, peinados y ropa nuevos. Tu personaje te espera en el salón de su reino, con su ropa y su arma. Se sumaron ruinas, santuarios y templos por todo el mapa, y las guerras con mucha gente rinden bastante mejor."
+    },
+    {
+      "fecha": "2026-12-27",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "El Guerrero y el Tanque pelean distinto",
+      "texto": "El Guerrero estrena guardia, carrera, golpes y habilidades, con pasos al frente y golpes de todo el cuerpo. El Tanque se planta detrás del escudo y mantiene la guardia al moverse. También hay un lanzador nuevo con forma de escudo."
+    },
+    {
+      "fecha": "2026-12-26",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "El Castillo del Emperador y criaturas renovadas",
+      "texto": "El castillo del centro de la Frontera tiene murallas de piedra marfil, jardines, un palacio con vitrales y un salón del trono donde se pelea por la bandera. Lobos, trasgos, esqueletos, gólems, mamuts y bestias de la Frontera se rehicieron. Y hay diez misiones cortas para aprender a jugar."
+    },
+    {
+      "fecha": "2026-12-25",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Las dos capitales, de nuevo",
+      "texto": "Puerto Aurora y Valdeceniza se rehicieron con los colores de cada reino y una casa para cada oficio. Llegaron el comercio directo entre jugadores, cinco rarezas de Especial a Mítico y un combo de tres habilidades por rama."
+    },
+    {
+      "fecha": "2026-12-23",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Ropa nueva para las cuatro clases",
+      "texto": "24 conjuntos nuevos, seis por clase: León para el Guerrero, Fortaleza para el Tanque, Vidente para el Mago y Montaraz para el Arquero, con capas que se mueven. La interfaz también es nueva, con marcos de metal y cuero y dos barras de habilidades."
+    },
+    {
+      "fecha": "2026-12-21",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Guardias de verdad, skins, oficios y puntería",
+      "texto": "Las fortalezas tienen guarniciones con el uniforme de su reino, que dan la alarma y se ayudan. Llegan ocho oficios con casi 200 recetas, cuatro skins que se ganan con misiones y el Mamut de la Frontera, que se cría y se ensilla. Las habilidades muestran hacia dónde van y las ramas completas funcionan en las mazmorras."
+    },
+    {
+      "fecha": "2026-12-20",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Gremios y mazmorras nuevas",
+      "texto": "Los gremios suben hasta el nivel 10, con depósito, eventos, guerras declaradas e isla propia. Las mazmorras tienen tres dificultades y jefes con fases, y cada hora se abren mazmorras míticas en la Frontera. También hay chat por canales y se puede elegir y curar a los aliados."
+    },
+    {
+      "fecha": "2026-12-15",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Monturas y un continente reorganizado",
+      "texto": "Los establos de Puerto Aurora y Valdeceniza ofrecen tres monturas: el Tharnok, la Aelyra y el Vorgrath. Además, la Frontera quedó entre dos ríos: se entra por cuatro puentes que terminan en fortines con bandera, y detrás de cada uno hay un campamento para reaparecer."
+    },
+    {
+      "fecha": "2026-12-06",
+      "etiqueta": "Sitio",
+      "titulo": "Nuevo sitio oficial",
+      "texto": "Renovamos la página de Nova Ceruleo: el mundo, las cuatro clases, las características del juego, una galería con imágenes del juego y esta sección de noticias para seguir el desarrollo."
+    },
+    {
+      "fecha": "2026-12-05",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Héroes renovados y mazmorras Heroicas",
+      "texto": "Armaduras nuevas y acero trabajado en los cuatro héroes, modo Heroico en la Cripta Nova y la Necrópolis Umbral, baúl en las posadas, esquiva y bloqueo. En pruebas: la elección de reino entre Aurora y Umbría y el combate entre reinos."
+    },
+    {
+      "fecha": "2026-12-05",
+      "etiqueta": "Comunidad",
+      "titulo": "La Alpha terminó",
+      "texto": "Gracias a quienes la jugaron y nos ayudaron a probarla. La versión en desarrollo sigue en el navegador y con el lanzador para PC, con la misma cuenta."
+    },
+    {
+      "fecha": "2026-11-04",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Personajes: nueva pantalla de selección",
+      "texto": "Elegí tu personaje viéndolo en 3D, con su clase, nivel y servidor. Borrar un personaje ahora pide confirmación y se puede recuperar durante 7 días."
+    },
+    {
+      "fecha": "2026-11-04",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Arreglos: equipo, objetivos y habilidades",
+      "texto": "Arrastrá objetos a su ranura para equiparlos (o clic derecho / doble clic). El clic sobre un monstruo lo selecciona también en las mazmorras, y las habilidades te dicen si falta objetivo o está fuera de alcance."
+    },
+    {
+      "fecha": "2026-11-04",
+      "etiqueta": "Versión en desarrollo",
+      "titulo": "Interfaz y controles estilo MMO clásico",
+      "texto": "Minimapa redondo, barras de acción, chat con pestañas, inventario y personaje con el héroe en 3D. Controles W/S, A/D de costado, Q/E girar, F carrera automática y Z caminar."
+    }
   ]
 }
