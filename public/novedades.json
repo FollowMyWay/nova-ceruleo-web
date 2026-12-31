@@ -1,6 +1,27 @@
 {
   "versiones": [
     {
+      "commit": "4cf44d6",
+      "titulo": "Asedios, guardias y una historia ordenada por nivel",
+      "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
+      "nuevo": [
+        "Cargas de asedio para los portones enemigos: se fabrican con Carpintería o se compran con insignias.",
+        "La tienda de guerra tiene tres pestañas: pertrechos, equipo con la pieza que elijas, y títulos que se ven sobre tu nombre.",
+        "Estandartes para la isla del gremio.",
+        "Misiones nuevas de mercado, grupo, exploración, arreglo de portones, defensa y torres.",
+        "Premio semanal de guerra para los que participaron."
+      ],
+      "cambios": [
+        "Las 25 misiones de la historia de cada reino van en orden de nivel y muestran el nivel recomendado. Tu progreso se conserva.",
+        "Los guardias tienen funciones distintas, se cubren y responden cuando les tiran de lejos.",
+        "Los portones resisten según cuántos jugadores atacan: para tomar un castillo hace falta un grupo.",
+        "Las recompensas de guerra empiezan en el nivel 40 y pagan más cuanto más resistencia hubo."
+      ],
+      "arreglos": [
+        "La ventana de misiones ya no se ensancha de más."
+      ]
+    },
+    {
       "commit": "c187dc7",
       "titulo": "Orillas naturales y pisadas en el agua",
       "resumen": "Ya se puede jugar la última versión. El juego se actualiza solo al abrir el lanzador.",
